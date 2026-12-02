@@ -1,6 +1,6 @@
 [
   {
-    "id": 28,
+    "id": 29,
     "date": "2026-12-02",
     "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
     "country": "South Korea",
@@ -10,6 +10,18 @@
     "fatalities": 0,
     "injuries": 7,
     "reference": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188469"
+  },
+  {
+    "id": 28,
+    "date": "2026-11-28",
+    "location": "Asadabad, Afghanistan",
+    "country": "Afghanistan",
+    "lat": 34.8741,
+    "lng": 71.1528,
+    "event": "เกิดเหตุระเบิดอย่างรุนแรงที่คลังเก็บวัตถุระเบิดของบริษัทเหมืองแร่ในพื้นที่ชานเมืองอาซาดาบัด จังหวัดคูนาร์ แรงระเบิดสร้างความเสียหายอย่างหนักแก่อาคารคลังสินค้าและทำให้อาคารโรงเรียนที่ตั้งอยู่ข้างเคียงพังถล่มลงมา ส่งผลให้มีผู้เสียชีวิตอย่างน้อย 10 ราย และได้รับบาดเจ็บประมาณ 110 ราย โดยเจ้าหน้าที่ระบุว่าสาเหตุเกิดจากความประมาทเลินเล่อและขาดมาตรฐานความปลอดภัยในการจัดเก็บวัตถุระเบิดสำหรับงานเหมือง",
+    "fatalities": 10,
+    "injuries": 110,
+    "reference": "https://www.jpost.com/middle-east/article-831154"
   },
   {
     "id": 27,
