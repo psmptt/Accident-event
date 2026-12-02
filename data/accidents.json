@@ -1,6 +1,6 @@
 [
   {
-    "id": 29,
+    "id": 30,
     "date": "2026-12-02",
     "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
     "country": "South Korea",
@@ -10,6 +10,18 @@
     "fatalities": 0,
     "injuries": 7,
     "reference": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188469"
+  },
+  {
+    "id": 29,
+    "date": "2026-11-29",
+    "location": "Elektrotyazhmash-Privod Plant, Lysva, Russia",
+    "country": "Russia",
+    "lat": 58.1061,
+    "lng": 57.8041,
+    "event": "เกิดเหตุเพลิงไหม้ขึ้นภายในโรงงานผลิตเครื่องจักรและอุปกรณ์ไฟฟ้า Elektrotyazhmash-Privod ที่เมืองลิสวา แคว้นเปียร์ม ประเทศรัสเซีย ส่งผลให้มีผู้ได้รับบาดเจ็บ 2 ราย เปลวไฟเริ่มปะทุขึ้นจากโรงปฏิบัติงานแห่งหนึ่งก่อนจะลุกลามไปยังโครงสร้างหลังคาของโรงงาน เจ้าหน้าที่สามารถควบคุมสถานการณ์ไว้ได้โดยที่สาเหตุของการเกิดเพลิงไหม้ยังอยู่ระหว่างการตรวจสอบ",
+    "fatalities": 0,
+    "injuries": 2,
+    "reference": "https://meduza.io/en/news/2026/11/30/fire-at-electrical-equipment-factory-in-russia-s-perm-region-injures-two"
   },
   {
     "id": 28,
