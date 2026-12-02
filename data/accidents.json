@@ -1,6 +1,42 @@
 [
   {
-    "id": 12,
+    "id": 25,
+    "date": "2026-10-16",
+    "location": "SynZeal Pharmachem, Saykha GIDC, Bharuch, India",
+    "country": "India",
+    "lat": 21.8384,
+    "lng": 72.8258,
+    "event": "เกิดเหตุถังปฏิกรณ์ขนาด 15 กิโลลิตรระเบิดระหว่างกระบวนการเติมไฮโดรเจนที่โรงงานผลิตยา SynZeal Pharmachem ในเขตนิคมอุตสาหกรรม Saykha GIDC รัฐคุชราต แรงระเบิดทำให้เศษชิ้นส่วนโลหะและเครื่องจักรปลิวกระจัดกระจายไปทั่ว ทั้งยังมีก๊าซเมทิลีนไดคลอไรด์รั่วไหล เหตุการณ์นี้ส่งผลให้คนงานเสียชีวิต 5 ราย และได้รับบาดเจ็บอีก 6 ราย",
+    "fatalities": 5,
+    "injuries": 6,
+    "reference": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/17/india039s-gujarat-pharmaceutical-plant-blast-kills-five-workers-six-injured-after-reactor-explosion"
+  },
+  {
+    "id": 24,
+    "date": "2026-10-14",
+    "location": "Intel Factory, Kiryat Gat, Israel",
+    "country": "Israel",
+    "lat": 31.61,
+    "lng": 34.7642,
+    "event": "เกิดเหตุระเบิดซึ่งคาดว่ามีสาเหตุมาจากถังแก๊สระเบิดที่โรงงานผลิตเซมิคอนดักเตอร์ของบริษัท Intel ในเมืองคิรยัตกัต ส่งผลให้เกิดเพลิงไหม้และสารอันตรายรั่วไหลภายในอาคาร เหตุการณ์ดังกล่าวทำให้มีคนงานเสียชีวิต 1 ราย และได้รับบาดเจ็บสาหัสอีก 2 ราย",
+    "fatalities": 1,
+    "injuries": 2,
+    "reference": "https://www.israel.com/news/three-intel-workers-seriously-hurt-in-kiryat-gat-plant-blast-and-fire"
+  },
+  {
+    "id": 23,
+    "date": "2026-10-14",
+    "location": "Chemical Manufacturing Facility, Ulsan, South Korea",
+    "country": "South Korea",
+    "lat": 35.5384,
+    "lng": 129.3114,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงขึ้นที่โรงงานผลิตเคมีภัณฑ์ในเมืองอุลซาน ส่งผลให้ต้องอพยพคนงานประมาณ 7,000 คนจากโครงการปิโตรเคมีใกล้เคียงเพื่อความปลอดภัย เจ้าหน้าที่ดับเพลิงได้ระดมกำลังและเฮลิคอปเตอร์เข้าควบคุมเพลิงจนสงบลงได้ โดยไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.joiff.com/news/"
+  },
+  {
+    "id": 22,
     "date": "2026-05-05",
     "location": "Eastern Kazakhstan",
     "country": "Kazakhstan",
@@ -12,7 +48,7 @@
     "reference": "https://discoveryalert.com.au/kazzinc-explosion-kazakhstan-zinc-smelter-safety-2026/"
   },
   {
-    "id": 11,
+    "id": 21,
     "date": "2026-04-25",
     "location": "Gujarat, India",
     "country": "India",
@@ -24,7 +60,7 @@
     "reference": "https://chemicals.economictimes.indiatimes.com/news/industry-and-market/major-explosion-at-bharuch-chemical-plant-leaves-15-workers-injured-prompts-safety-review/130485713"
   },
   {
-    "id": 10,
+    "id": 20,
     "date": "2026-04-09",
     "location": "Republic of Tatarstan, Russia",
     "country": "Russia",
@@ -36,7 +72,7 @@
     "reference": "https://www.joiff.com/russia-deadly-blast-at-tatarstan-petrochemical-plant-triggers-investigation"
   },
   {
-    "id": 22,
+    "id": 19,
     "date": "2026-03-25",
     "location": "Santa Fe gold mine, El Rosario, Sinaloa, Mexico",
     "country": "Mexico",
@@ -45,10 +81,10 @@
     "event": "เกิดเหตุดินถล่มเขื่อนกักเก็บแร่ภายในเหมืองทอง Santa Fe ใน El Rosario รัฐ Sinaloa ประเทศเม็กซิโก ทำให้คนงานเหมืองสี่คนติดอยู่ใต้ดิน. คนงานเหมืองหนึ่งคนได้รับการช่วยเหลืออย่างปลอดภัยหลังจากติดอยู่กว่า 100 ชั่วโมง ส่วนคนงานเหมืองอีก 21 คนหนีออกมาได้โดยไม่ได้รับอันตราย.",
     "fatalities": 0,
     "injuries": 1,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl7vCWu1houxbinnKVcMnHGkj55yoJ5c0xKe_CIvHn2rs_pP-7gXepZaM41rCjF3HhaYJkcfM34kuyPEmQioercjww2QhBeeXAvob4gxOkrRfstSWVmdTkA6QGEf-QkPGlkNTEO_8ktsDsVgleJiuaQW0ZpLcn3KN4O_jZNToLsKczWBpNWZh6SStLb-Sq02RfJ_i7pHXjYOYy_ip9v3LVST_-U2Hl0E04b-x3NVTE1bsj4fzp8g=="
+    "reference": null
   },
   {
-    "id": 13,
+    "id": 18,
     "date": "2026-03-23",
     "location": "Valero Port Arthur Refinery, Port Arthur, United States",
     "country": "United States",
@@ -57,10 +93,10 @@
     "event": "เกิดเหตุเพลิงไหม้และระเบิดที่โรงกลั่นน้ำมัน Valero Port Arthur ในรัฐเท็กซัส สหรัฐอเมริกา ทำให้เกิดควันดำขนาดใหญ่พวยพุ่งขึ้นสู่ท้องฟ้าและมีการสั่งให้อพยพผู้คนในพื้นที่ใกล้เคียง. สาเหตุเบื้องต้นเชื่อว่าเกี่ยวข้องกับหน่วยทำความร้อน แต่ไม่มีรายงานผู้บาดเจ็บหรือเสียชีวิต.",
     "fatalities": 0,
     "injuries": 0,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6zE5NfeDxcB3ANIIR_dhIUJ0FKiOL97_LOrNz4IuR5WZKFsHxAWtYrOXtIg7rwuGzmXLOZKeZDdUvQKp2pEvhxDc5ZlRBnZaw5cAJz_oP_HvXhnFpY1WHnyEydfeZdcX6krsWXacCB2eJrqfDmDbuiQwiC2wR2VJZV68vXA=="
+    "reference": null
   },
   {
-    "id": 19,
+    "id": 17,
     "date": "2026-03-19",
     "location": "Liyuan Technology Co., Ltd., Alxa League, Inner Mongolia, China",
     "country": "China",
@@ -69,10 +105,10 @@
     "event": "เกิดเหตุระเบิดขึ้นที่โรงงานผลิตไนเตรตของบริษัท Liyuan Technology Co., Ltd. ในเขตปกครองตนเองมองโกเลียใน ประเทศจีน ทำให้เกิดควันสีเหลืองและขาวเทาจำนวนมาก. มีผู้สูญหายสองรายและบาดเจ็บเล็กน้อยสามราย สาเหตุของอุบัติเหตุยังอยู่ระหว่างการสอบสวน.",
     "fatalities": 0,
     "injuries": 3,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Lj6tJVrOUEraSpJFUP_6pcSZOiyJ1MtIMM-ma7PDnHnYIGkCARtlbhTILeMAmTyAc_yCLpjNCwcfUCgJNZKCOuV65mdOhDtpv5aPEiqUgdq1BufQDPZHOuxC2m2K1xvTz1qXIyHs3Nhdiynbi9H9O7eLo9vUngYCKnXWB7eUMHlBmElsJtqEnJG3xf2MOGTHdAahljzMnR5o_2dwTZ8mPg=="
+    "reference": null
   },
   {
-    "id": 15,
+    "id": 16,
     "date": "2026-03-11",
     "location": "Sunset Park, Brooklyn, New York, United States",
     "country": "United States",
@@ -81,10 +117,10 @@
     "event": "เกิดเหตุเพลิงไหม้ขนาดใหญ่ระดับห้าสัญญาณเตือนภัยที่คลังสินค้าสามแห่งใน Sunset Park บรูคลิน นิวยอร์ก ทำให้เกิดความเสียหายอย่างหนักและอาคารบางส่วนพังถล่ม. นักผจญเพลิงสองนายได้รับบาดเจ็บเล็กน้อยจากการสูดดมควัน ส่วนสาเหตุของเพลิงไหม้อยู่ระหว่างการสอบสวน.",
     "fatalities": 0,
     "injuries": 2,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTk8xqEuNhIORNpXQxBu3gLvUsQBlaJRn0-uUOqRh6T_-_PZoMcsVtwoRUqNCkgiYhkaGI3U0vAHz78govJ7vBTrW1VlEhQQySCXWrz2v-DKpLCvVHjQRqbz2kozkKI8X2d5Ce7QCppK9btcIIvzvkl3xL0pp71G3NjQ=="
+    "reference": null
   },
   {
-    "id": 21,
+    "id": 15,
     "date": "2026-03-10",
     "location": "Byron Nuclear Generating Station, Byron, Illinois, United States",
     "country": "United States",
@@ -93,10 +129,10 @@
     "event": "เกิดเหตุสารเคมีที่ไม่ใช่รังสีรั่วไหลจากถังเก็บในอาคารกังหันของโรงไฟฟ้าพลังงานนิวเคลียร์ Byron Generating Station ใน Byron รัฐอิลลินอยส์. มีผู้ป่วย 8 รายถูกนำส่งโรงพยาบาลโดยรถพยาบาลเพื่อป้องกันไว้ก่อน และอีก 10 รายเดินทางไปโรงพยาบาลเอง. ไม่มีรายงานการบาดเจ็บสาหัส.",
     "fatalities": 0,
     "injuries": 18,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBncsyFcugI2QTMk0QxhbN2NSkEivbvCmLasmbgEGlWttkigJxcJm5--cUXJBkGLydXhmAo71F-8NBfzbmQsd2MAvxLe5RTfrhPFwJrokclM2xYN5z2lMvyHM2a7tl37FTHiBeeIENOUm81ymZJskSU763CyLsSIr8drECuFWjaB-ENSW_ykEVXiSwaAqFyH4Ua91ESjoT7NSp5fj_c_s8_Syn7pGfjb81rjs3b4yhSS9t0aR65_r-oCOTFkMhHzvR-weJy3TbNxNy4g=="
+    "reference": null
   },
   {
-    "id": 18,
+    "id": 14,
     "date": "2026-03-06",
     "location": "Global Warehouse Solutions, Northwest Miami-Dade, Florida, United States",
     "country": "United States",
@@ -105,22 +141,10 @@
     "event": "เกิดเหตุเพลิงไหม้ขนาดใหญ่ระดับห้าสัญญาณเตือนภัยที่คลังสินค้าขนาดใหญ่ของ Global Warehouse Solutions ใน Northwest Miami-Dade รัฐฟลอริดา ทำให้หลังคาพังถล่มและผนังภายนอกบางส่วนยุบลง. ไม่มีรายงานผู้บาดเจ็บ แต่สาเหตุของเพลิงไหม้อยู่ระหว่างการสอบสวน.",
     "fatalities": 0,
     "injuries": 0,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHktMUmNht7Ps8Ff5G2k9_a-uiI5I8esHyvh6llZ4lx9nBLqiBfAX2nSQ29aO8zrB__lMpH1zxehtmmjFSHPZukKc8Q5owWrXIfqE6wk_YDttp06XAqDiTaBbfGwAKKoINXYZQPoP-nwDCdUchVxK4Jn1QqhXxUBvCs6S6qUeJpSrh-EhWoqw1vRllQ"
+    "reference": null
   },
   {
-    "id": 17,
-    "date": "2026-03-05",
-    "location": "Petromax Refining Company, East Harris County, Texas, United States",
-    "country": "United States",
-    "lat": 29.8680014,
-    "lng": -95.1282643,
-    "event": "เกิดเหตุเพลิงไหม้ถังเก็บสารเคมีที่โรงกลั่น Petromax Refining Company ใน East Harris County รัฐเท็กซัส. แม้จะไม่มีเปลวไฟให้เห็นเมื่อเจ้าหน้าที่มาถึง แต่มีรายงานกลิ่นสารเคมีรุนแรงในพื้นที่. ไม่มีผู้บาดเจ็บและพนักงานทุกคนปลอดภัย สาเหตุอยู่ระหว่างการสอบสวน.",
-    "fatalities": 0,
-    "injuries": 0,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlLqmB5wnynKEXKxxgRDEsXRKvAYR_aiRS7ovLzTiqk0ZwgykH9OeKdBnOoFlo443Xo33MiMpcAIRY-6Jd751TIk4zPN-rppk5JVvmBVPtydmurU8XJYTLKxD_LqPwS5YZ-rALTkvWbHUicpTMveeYrdF1idtFMY-6lYXYD0_0IRpZb8G8tv9rw85u0ZkH0ymyY3ilMlU4Wj0nANJezZnfBUCi-CKMWtE8t9OgFimDl5i95kFz92I="
-  },
-  {
-    "id": 16,
+    "id": 13,
     "date": "2026-03-05",
     "location": "Savita Naturals facility, Logan Township, New Jersey, United States",
     "country": "United States",
@@ -129,10 +153,22 @@
     "event": "เกิดการระเบิดรุนแรงและเพลิงไหม้ที่โรงงานแปรรูปเนยโกโก้ Savita Naturals ใน Logan Township รัฐนิวเจอร์ซีย์ ทำให้เกิดความเสียหายอย่างรุนแรงและอาคารบางส่วนพังถล่ม. มีคนงานสี่คนได้รับบาดเจ็บสาหัส และอีกหนึ่งคนในอาคารใกล้เคียงมีอาการป่วยฉุกเฉินทางการแพทย์. มีการเก็บโพรเพนจำนวนมากในโรงงาน และสาเหตุอยู่ระหว่างการสอบสวน.",
     "fatalities": 0,
     "injuries": 5,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyBTfvnh2ljrhDN39rSIl10YkfFgs2e9t_e0ZCSpRRhzbqHapZbELDvA_Ct-29L8sYcmNZ4sLqBbGB7-Q84LLVSrlkZZnb_W_tPPOuncgWnRVJeHDrSZIIxxbockzcaxoieNDw7NaZkeQ_SDSHL0qEJlkWiy8nRJDYc5lWTg32PXPn0nI="
+    "reference": null
   },
   {
-    "id": 14,
+    "id": 12,
+    "date": "2026-03-05",
+    "location": "Petromax Refining Company, East Harris County, Texas, United States",
+    "country": "United States",
+    "lat": 29.8680014,
+    "lng": -95.1282643,
+    "event": "เกิดเหตุเพลิงไหม้ถังเก็บสารเคมีที่โรงกลั่น Petromax Refining Company ใน East Harris County รัฐเท็กซัส. แม้จะไม่มีเปลวไฟให้เห็นเมื่อเจ้าหน้าที่มาถึง แต่มีรายงานกลิ่นสารเคมีรุนแรงในพื้นที่. ไม่มีผู้บาดเจ็บและพนักงานทุกคนปลอดภัย สาเหตุอยู่ระหว่างการสอบสวน.",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": null
+  },
+  {
+    "id": 11,
     "date": "2026-03-04",
     "location": "Rubaya mines, Masisi territory, North Kivu, Democratic Republic of Congo",
     "country": "Democratic Republic of Congo",
@@ -141,10 +177,10 @@
     "event": "เกิดเหตุดินถล่มครั้งใหญ่ที่เหมือง Rubaya ในสาธารณรัฐประชาธิปไตยคองโก ทำให้เหมืองถล่มและมีผู้เสียชีวิตกว่า 200 ราย รวมถึงเด็กจำนวนมาก. สาเหตุเกิดจากฝนตกหนักและการทำเหมืองที่ไม่ถูกสุขลักษณะเป็นเวลาหลายปี.",
     "fatalities": 200,
     "injuries": 20,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9x5iFAtfm-aM8xm23IqYiBfBPyOaeFQ1NsGholWDbEj4aDeioerxQNclQGf0KtE4Um-_aeMKkzNiAbY7pmhKdlUEEj0_xnJtYf3bbwHuYH2e3FH4CRkwekH-CyOLAxH45c07uZu7LesRUTDCJZ8b1BmIn3w=="
+    "reference": null
   },
   {
-    "id": 20,
+    "id": 10,
     "date": "2026-03-03",
     "location": "Silfab Solar, Fort Mill, York County, South Carolina, United States",
     "country": "United States",
@@ -153,7 +189,7 @@
     "event": "เกิดเหตุสารเคมีรั่วไหลที่โรงงาน Silfab Solar ใน Fort Mill รัฐเซาท์แคโรไลนา โดยมีโพแทสเซียมไฮดรอกไซด์ประมาณ 300 แกลลอนรั่วไหลออกมาพร้อมกับไฮโดรเจนเปอร์ออกไซด์. สารเคมีได้ไหลลงสู่บ่อกักเก็บในสถานที่. ไม่มีรายงานผู้บาดเจ็บและสาเหตุอยู่ระหว่างการสอบสวน.",
     "fatalities": 0,
     "injuries": 0,
-    "reference": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMVpD4q0gHHMR6K55FKnG7K951JWZuqMOUzlhFrN2B_kHng--OGZjJnlC-9YHc2bWH8MZH3S5qm_xmFr12hwDaTtpJnOCdQPg0ENpQH4bt-EapyCZMrN8Vue0oaB99TU3tdEBrxXaca7WzAJqWbkwbW0xeKwDtfu2Z7dOpzPoA3Q=="
+    "reference": null
   },
   {
     "id": 9,
@@ -192,7 +228,7 @@
     "reference": "https://www.hindustantimes.com/india-news/35-injured-10-critical-as-explosion-triggers-fire-in-faridabad-chemical-factory-101771251170918.html"
   },
   {
-    "id": 5,
+    "id": 6,
     "date": "2026-02-09",
     "location": "Baiji oil facility, Iraq",
     "country": "Iraq",
@@ -204,19 +240,7 @@
     "reference": "https://www.hazardexonthenet.net/article/220422/Fire-at-oil-refinery-kills-one--injures-13-in-Iraq.aspx"
   },
   {
-    "id": 6,
-    "date": "2026-01-29",
-    "location": "Langeloth Metallurgical Co, USA",
-    "country": "USA",
-    "lat": 40.3815,
-    "lng": -80.4162,
-    "event": "เกิดเหตุระเบิดที่โรงงานแปรรูปโลหะใน Smith Township เหตุการณ์เกิดขึ้นเมื่อรถบรรทุกถังขนส่งแมกนีเซียมคลอไรด์เทสารลงในถังเก็บผิดประเภทที่มีไฮโดรเจนเปอร์ออกไซด์จัดเก็บอยู่ มีการสั่งให้ประชาชนอพยพ",
-    "fatalities": 0,
-    "injuries": 5,
-    "reference": "https://www.weirtondailytimes.com/news/local-news/2026/01/blast-at-smith-township-plant-injures-5/"
-  },
-  {
-    "id": 4,
+    "id": 5,
     "date": "2026-01-29",
     "location": "Tüpraş Izmit, Turkey",
     "country": "Turkey",
@@ -226,6 +250,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://www.hazardexonthenet.net/article/220275/Explosion-causes-fire-to-break-out-at-T%C3%BCrkiye-s-largest-oil-refinery.aspx"
+  },
+  {
+    "id": 4,
+    "date": "2026-01-29",
+    "location": "Langeloth Metallurgical Co, USA",
+    "country": "USA",
+    "lat": 40.3815,
+    "lng": -80.4162,
+    "event": "เกิดเหตุระเบิดที่โรงงานแปรรูปโลหะใน Smith Township เหตุการณ์เกิดขึ้นเมื่อรถบรรทุกถังขนส่งแมกนีเซียมคลอไรด์เทสารลงในถังเก็บผิดประเภทที่มีไฮโดรเจนเปอร์ออกไซด์จัดเก็บอยู่ มีการสั่งให้ประชาชนอพยพ",
+    "fatalities": 0,
+    "injuries": 5,
+    "reference": "https://www.weirtondailytimes.com/news/local-news/2026/01/blast-at-smith-township-plant-injures-5/"
   },
   {
     "id": 3,
@@ -240,7 +276,7 @@
     "reference": "https://www.hazardexonthenet.net/article/220275/Explosion-causes-fire-to-break-out-at-T%C3%BCrkiye-s-largest-oil-refinery.aspx"
   },
   {
-    "id": 1,
+    "id": 2,
     "date": "2026-01-20",
     "location": "ราชบุรี, ประเทศไทย",
     "country": "Thailand",
@@ -252,7 +288,7 @@
     "reference": "https://www.hazardexonthenet.net/article/213380/Fire-at-one-of-the-world-s-largest-battery-storage-facilities-forces-evacuations.aspx"
   },
   {
-    "id": 2,
+    "id": 1,
     "date": "2026-01-18",
     "location": "Baogang United Steel, China",
     "country": "China",

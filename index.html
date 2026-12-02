@@ -7,7 +7,7 @@
      - GEMINI_API_KEY  (รับได้ที่ aistudio.google.com)
      - GITHUB_TOKEN   (GitHub PAT with repo scope)
      - GITHUB_REPO    (เช่น tanasatit/Accident-event)
-     - CRON_SECRET    (สร้างด้วย openssl rand -hex 32)
+     - CRON_SECRET    (สร้างด้วย openssl rand -hex 32; ต้องตั้งค่า ใช้กับปุ่มอัปเดตด้วย)
   4. กด Deploy — เว็บไซต์จะพร้อมใช้งานทันที
   สำหรับทดสอบในเครื่อง: cp .env.sample .env  แล้วรัน  vercel dev
 -->
@@ -16,11 +16,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>รายงานอุบัติเหตุอุตสาหกรรมโลก 2569</title>
+  <title>รายงานอุบัติเหตุอุตสาหกรรมโลก</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="/logo.png" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
   <style>
     :root {
       --navy:#1a2744;--navy-mid:#1e3060;
@@ -106,6 +108,10 @@
     /* CHART */
     .chart-wrap{background:var(--surface);border:1px solid var(--outline);border-radius:var(--r-xl);padding:24px;box-shadow:var(--sh-sm)}
     #monthly-chart{max-height:340px}
+    .seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+    .seg-btn{background:var(--surface);color:var(--navy);border:1.5px solid var(--outline);padding:6px 14px;border-radius:var(--r-pill);font-family:var(--font-th);font-size:13px;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+    .seg-btn:hover{background:var(--sv);border-color:var(--navy)}
+    .seg-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 
     /* WEEK NAV */
     .week-nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -152,6 +158,14 @@
     .pg-btn:disabled{color:var(--textm);border-color:var(--outline);cursor:not-allowed}
     .pg-info{font-family:var(--font-d);font-size:13px;font-weight:700;color:var(--text2);padding:7px 14px;background:var(--sv);border:1.5px solid var(--outline);border-radius:var(--r-pill)}
 
+    /* UPDATE BUTTON */
+    .upd-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:6px;margin-top:10px}
+    .upd-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);padding:7px 16px;border-radius:var(--r-pill);font-family:var(--font-th);font-size:13px;font-weight:600;cursor:pointer;transition:background .15s}
+    .upd-btn:hover:not(:disabled){background:rgba(255,255,255,.22)}
+    .upd-btn:disabled{opacity:.6;cursor:wait}
+    .upd-msg{font-size:12px;color:rgba(255,255,255,.75);max-width:340px;text-align:right}
+    .upd-msg.err{color:#FCA5A5}.upd-msg.ok{color:#86EFAC}
+
     /* ERROR */
     .load-error{text-align:center;padding:60px 20px;color:var(--red);font-size:15px}
 
@@ -179,12 +193,16 @@
       <div class="hdr-ico" style="width:auto;padding:0;min-width:unset;background:none;border:none"><img src="/logo.png" alt="logo" style="height:48px;width:auto;object-fit:contain;display:block"></div>
       <div>
         <div class="hdr-title">รายงานอุบัติเหตุอุตสาหกรรมโลก</div>
-        <div class="hdr-sub">Global Major Industrial Accident Report · ปี 2569 (2026)</div>
+        <div class="hdr-sub" id="hdr-sub">Global Major Industrial Accident Report</div>
       </div>
     </div>
     <div class="hdr-period">
       <div class="period-lbl">เดือนปัจจุบัน</div>
       <div class="period-val" id="period-val">—</div>
+      <div class="upd-wrap">
+        <button class="upd-btn" id="upd-btn" onclick="updateData()" title="ค้นหาเหตุการณ์ย้อนหลัง 7 วัน">↻ อัปเดตข้อมูล</button>
+        <div class="upd-msg" id="upd-msg" aria-live="polite"></div>
+      </div>
     </div>
   </div>
   <div class="stat-bar">
@@ -241,7 +259,15 @@
   </section>
 
   <section class="sec">
-    <div class="sec-title" style="margin-bottom:14px">กราฟสถิติรายเดือน</div>
+    <div class="sec-title-row">
+      <div class="sec-title">กราฟสถิติ</div>
+      <div class="seg" role="group" aria-label="เลือกประเภทกราฟ">
+        <button class="seg-btn" data-type="bar-h" aria-pressed="true" onclick="setChartType('bar-h')">แท่งแนวนอน</button>
+        <button class="seg-btn" data-type="bar-v" aria-pressed="false" onclick="setChartType('bar-v')">แท่งแนวตั้ง</button>
+        <button class="seg-btn" data-type="line" aria-pressed="false" onclick="setChartType('line')">เส้น</button>
+        <button class="seg-btn" data-type="doughnut" aria-pressed="false" onclick="setChartType('doughnut')">วงกลม (สัดส่วนความรุนแรง)</button>
+      </div>
+    </div>
     <div class="chart-wrap">
       <canvas id="monthly-chart"></canvas>
     </div>
@@ -261,12 +287,13 @@
 
 </main>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" integrity="sha256-s4B2di9zY7yekStouOA0gmeY213ya7YfAA7C56MTe8c=" crossorigin="anonymous"></script>
 <script>
 const TH_MONTHS=["มกราคม","กุมภาพันธ์","มีนาคม","เมษายน","พฤษภาคม","มิถุนายน","กรกฎาคม","สิงหาคม","กันยายน","ตุลาคม","พฤศจิกายน","ธันวาคม"];
 const TH_MONTHS_SHORT=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
 const CARDS_PER_PAGE=6;
+const UPDATE_DAYS=7; // how far back the update button searches
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function parseLocalDate(s){const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d);}
@@ -280,10 +307,17 @@ function impactText(f,i){
   return 'ไม่มีผู้ได้รับบาดเจ็บหรือเสียชีวิต';
 }
 function markerColor(f,i){return f>0?'#DC2626':i>0?'#EA580C':'#2563EB';}
-function hostOf(url){try{return new URL(url).hostname.replace(/^www\./,'');}catch(e){return url.slice(0,40)+'…';}}
+function safeUrl(u){try{const x=new URL(u);return(x.protocol==='http:'||x.protocol==='https:')?x.href:'';}catch(e){return'';}}
+function hostOf(url){try{return new URL(url).hostname.replace(/^www\./,'');}catch(e){return String(url).slice(0,40)+'…';}}
+function refLink(a){
+  const u=safeUrl(a.reference);
+  if(u)return `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer" class="field-link">↗ ${esc(hostOf(u))}</a>`;
+  const q=encodeURIComponent(`${a.location} ${a.date} industrial accident`);
+  return `<a href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener noreferrer" class="field-link">🔎 ค้นหาข่าวที่เกี่ยวข้อง</a>`;
+}
 
 
-let ALL=[],monthOffset=0,cardPage=1;
+let ALL=[],monthOffset=0,cardPage=1,MIN_OFFSET=0;
 
 function getMonthRange(offset){
   const now=new Date();
@@ -301,6 +335,10 @@ async function init(){
   if(!res.ok)throw new Error(`HTTP ${res.status}`);
   ALL=await res.json();
   const now=new Date(),cm=now.getMonth(),cy=now.getFullYear();
+  document.getElementById('hdr-sub').textContent=`Global Major Industrial Accident Report · ปี ${cy+543} (${cy})`;
+  document.title=`รายงานอุบัติเหตุอุตสาหกรรมโลก ${cy+543}`;
+  const first=ALL.reduce((m,a)=>{const d=parseLocalDate(a.date);return !m||d<m?d:m;},null);
+  MIN_OFFSET=first?(first.getFullYear()-cy)*12+first.getMonth()-cm:0;
   const CUR_M=ALL.filter(a=>{const d=parseLocalDate(a.date);return d.getMonth()===cm&&d.getFullYear()===cy;});
   renderHeader(cm,cy,CUR_M);
   renderTable(cm,cy);
@@ -339,38 +377,79 @@ function renderTable(cm,cy){
   document.getElementById('tbl-foot-label').textContent=`รวมทั้งปี ${cy+543} (ข้อมูลที่มี)`;
 }
 
+const CHART_TYPES=['bar-h','bar-v','line','doughnut'];
+const CHART_FONT={family:"'Sarabun',sans-serif"};
+let chartType='bar-h',chartInst=null;
+try{const s=localStorage.getItem('chart-type');if(CHART_TYPES.includes(s))chartType=s;}catch(e){}
+
+function setChartType(t){
+  if(!CHART_TYPES.includes(t))return;
+  chartType=t;
+  try{localStorage.setItem('chart-type',t);}catch(e){}
+  renderChart();
+}
+
 function renderChart(){
+  document.querySelectorAll('.seg-btn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.type===chartType)));
   const cy=new Date().getFullYear();
+  const yearData=ALL.filter(a=>parseLocalDate(a.date).getFullYear()===cy);
   const map={};
-  ALL.filter(a=>parseLocalDate(a.date).getFullYear()===cy).forEach(a=>{
-    const d=parseLocalDate(a.date),k=d.getMonth();
+  yearData.forEach(a=>{
+    const k=parseLocalDate(a.date).getMonth();
     if(!map[k])map[k]={cases:0,fatal:0,injury:0};
     map[k].cases++;map[k].fatal+=a.fatalities;map[k].injury+=a.injuries;
   });
   const months=Object.keys(map).sort((a,b)=>+a-+b);
+  if(chartInst){chartInst.destroy();chartInst=null;}
   if(!months.length)return;
   const ctx=document.getElementById('monthly-chart').getContext('2d');
-  new Chart(ctx,{
-    type:'bar',
-    data:{
-      labels:months.map(m=>TH_MONTHS_SHORT[+m]),
-      datasets:[
-        {label:'เหตุการณ์',data:months.map(m=>map[m].cases),backgroundColor:'rgba(37,99,235,0.8)',borderColor:'#2563EB',borderWidth:1,borderRadius:4},
-        {label:'ผู้เสียชีวิต',data:months.map(m=>map[m].fatal),backgroundColor:'rgba(220,38,38,0.8)',borderColor:'#DC2626',borderWidth:1,borderRadius:4},
-        {label:'ผู้บาดเจ็บ',data:months.map(m=>map[m].injury),backgroundColor:'rgba(234,88,12,0.8)',borderColor:'#EA580C',borderWidth:1,borderRadius:4}
-      ]
-    },
-    options:{
-      indexAxis:'y',
-      responsive:true,
-      plugins:{
-        legend:{position:'top',labels:{font:{family:"'Sarabun',sans-serif",size:13},padding:16}},
-        tooltip:{callbacks:{title:ctx=>[TH_MONTHS[months[ctx[0].dataIndex]]]}}
+  const legend={position:'top',labels:{font:{...CHART_FONT,size:13},padding:16}};
+
+  if(chartType==='doughnut'){
+    const dead=yearData.filter(a=>a.fatalities>0).length;
+    const hurt=yearData.filter(a=>a.fatalities===0&&a.injuries>0).length;
+    const none=yearData.length-dead-hurt;
+    chartInst=new Chart(ctx,{
+      type:'doughnut',
+      data:{
+        labels:['มีผู้เสียชีวิต','มีผู้บาดเจ็บ (ไม่มีผู้เสียชีวิต)','ไม่มีผู้บาดเจ็บ'],
+        datasets:[{data:[dead,hurt,none],backgroundColor:['#DC2626','#EA580C','#2563EB'],borderColor:'#fff',borderWidth:2}]
       },
-      scales:{
-        x:{beginAtZero:true,ticks:{precision:0,font:{family:"'Sarabun',sans-serif"}},grid:{color:'rgba(0,0,0,.05)'}},
-        y:{ticks:{font:{family:"'Sarabun',sans-serif",size:13}},grid:{display:false}}
+      options:{
+        responsive:true,
+        plugins:{
+          legend,
+          title:{display:true,text:`สัดส่วนเหตุการณ์ตามความรุนแรง ปี ${cy+543} (ทั้งหมด ${yearData.length} เหตุการณ์)`,font:{...CHART_FONT,size:14,weight:'600'}},
+          tooltip:{callbacks:{label:c=>` ${c.label}: ${c.parsed} เหตุการณ์ (${Math.round(c.parsed/yearData.length*100)}%)`}}
+        }
       }
+    });
+    return;
+  }
+
+  const horizontal=chartType==='bar-h',isLine=chartType==='line';
+  const series=[
+    {label:'เหตุการณ์',key:'cases',rgb:'37,99,235',hex:'#2563EB'},
+    {label:'ผู้เสียชีวิต',key:'fatal',rgb:'220,38,38',hex:'#DC2626'},
+    {label:'ผู้บาดเจ็บ',key:'injury',rgb:'234,88,12',hex:'#EA580C'}
+  ];
+  const datasets=series.map(s=>isLine
+    ?{label:s.label,data:months.map(m=>map[m][s.key]),borderColor:s.hex,backgroundColor:s.hex,borderWidth:2.5,tension:.3,pointRadius:4,pointHoverRadius:6,fill:false}
+    :{label:s.label,data:months.map(m=>map[m][s.key]),backgroundColor:`rgba(${s.rgb},0.8)`,borderColor:s.hex,borderWidth:1,borderRadius:4});
+  const valueAxis={beginAtZero:true,ticks:{precision:0,font:CHART_FONT},grid:{color:'rgba(0,0,0,.05)'}};
+  const labelAxis={ticks:{font:{...CHART_FONT,size:13}},grid:{display:false}};
+  chartInst=new Chart(ctx,{
+    type:isLine?'line':'bar',
+    data:{labels:months.map(m=>TH_MONTHS_SHORT[+m]),datasets},
+    options:{
+      indexAxis:horizontal?'y':'x',
+      responsive:true,
+      interaction:isLine?{mode:'index',intersect:false}:undefined,
+      plugins:{
+        legend,
+        tooltip:{callbacks:{title:c=>[TH_MONTHS[months[c[0].dataIndex]]]}}
+      },
+      scales:horizontal?{x:valueAxis,y:labelAxis}:{x:labelAxis,y:valueAxis}
     }
   });
 }
@@ -379,6 +458,7 @@ function renderCards(){
   const {start,end,month,year}=getMonthRange(monthOffset);
   document.getElementById('month-label').textContent=formatMonthLabel(month,year);
   document.getElementById('next-month-btn').disabled=(monthOffset>=0);
+  document.getElementById('prev-month-btn').disabled=(monthOffset<=MIN_OFFSET);
 
   const inMonth=ALL
     .filter(a=>{const d=parseLocalDate(a.date);return d>=start&&d<=end;})
@@ -414,7 +494,7 @@ function renderCards(){
         <div class="field"><div class="field-lbl">เหตุการณ์</div><div class="field-txt">${esc(a.event)}</div></div>
         <div class="field"><div class="field-lbl">ผลกระทบ</div><div class="field-impact">${esc(impactText(a.fatalities,a.injuries))}</div></div>
         <div class="field"><div class="field-lbl">อ้างอิง</div>
-          <a href="${esc(a.reference)}" target="_blank" rel="noopener noreferrer" class="field-link">↗ ${esc(hostOf(a.reference))}</a>
+          ${refLink(a)}
         </div>
       </div></div>`;
   });
@@ -462,6 +542,37 @@ function renderMap(){
         <div class="popup-tags">${fTag}${iTag}${nTag}</div>
       </div>`,{maxWidth:280}).addTo(map);
   });
+}
+
+async function updateData(){
+  const btn=document.getElementById('upd-btn'),msg=document.getElementById('upd-msg');
+  const setMsg=(t,c)=>{msg.textContent=t;msg.className='upd-msg'+(c?' '+c:'');};
+  let secret='';
+  try{secret=sessionStorage.getItem('upd-secret')||'';}catch(e){}
+  if(!secret){
+    secret=(prompt('ใส่รหัสผู้ดูแลระบบ (CRON_SECRET)')||'').trim();
+    if(!secret)return;
+  }
+  btn.disabled=true;
+  setMsg(`กำลังค้นหาข้อมูลย้อนหลัง ${UPDATE_DAYS} วัน อาจใช้เวลาประมาณ 1 นาที…`);
+  try{
+    const res=await fetch(`/api/update-accidents?days=${UPDATE_DAYS}`,{method:'POST',headers:{'x-cron-secret':secret}});
+    const data=await res.json().catch(()=>({}));
+    if(res.status===401){
+      try{sessionStorage.removeItem('upd-secret');}catch(e){}
+      setMsg('รหัสไม่ถูกต้อง','err');
+      return;
+    }
+    if(!res.ok)throw new Error(data.error||`HTTP ${res.status}`);
+    try{sessionStorage.setItem('upd-secret',secret);}catch(e){}
+    const warn=data.failedWindows>0?` (ค้นหาไม่สำเร็จ ${data.failedWindows} จาก ${data.windows} ช่วง ลองกดอีกครั้ง)`:'';
+    if(data.added>0)setMsg(`เพิ่มข้อมูลใหม่ ${data.added} รายการ เว็บไซต์กำลังอัปเดต รอประมาณ 1 นาทีแล้วรีเฟรชหน้านี้${warn}`,data.failedWindows>0?'':'ok');
+    else setMsg(`ไม่พบเหตุการณ์ใหม่${warn}`,data.failedWindows>0?'':'ok');
+  }catch(err){
+    setMsg(`อัปเดตไม่สำเร็จ: ${err.message}`,'err');
+  }finally{
+    btn.disabled=false;
+  }
 }
 
 init().catch(err=>{

@@ -1,4 +1,13 @@
 {
   "rewrites": [{ "source": "/api/(.*)", "destination": "/api/$1" }],
+  "functions": {
+    "api/update-accidents.js": { "maxDuration": 300 }
+  },
+  "headers": [
+    {
+      "source": "/data/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    }
+  ],
   "crons": [{ "path": "/api/update-accidents", "schedule": "0 6 * * *" }]
 }
