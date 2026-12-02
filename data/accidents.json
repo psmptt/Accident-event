@@ -1,6 +1,5 @@
 [
   {
-<<<<<<< HEAD
     "id": 98,
     "date": "2026-11-30",
     "location": "Okara District, Punjab, Pakistan",
@@ -805,8 +804,7 @@
     "reference": "https://www.newindianexpress.com/states/gujarat/2026/Oct/17/five-killed-five-injured-in-explosion-at-gujarat-chemical-unit"
   },
   {
-    "id": 31,
-=======
+
     "id": 30,
     "date": "2026-12-02",
     "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
@@ -868,7 +866,6 @@
   },
   {
     "id": 25,
->>>>>>> 3a788e5d60f5ba9de21ce920012ab3f6dabc60c9
     "date": "2026-10-16",
     "location": "SynZeal Pharmachem, Saykha GIDC, Bharuch, India",
     "country": "India",
