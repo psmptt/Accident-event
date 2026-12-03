@@ -1,6 +1,30 @@
 [
   {
-    "id": 98,
+    "id": 106,
+    "date": "2026-12-03",
+    "location": "Barrio Industrial, Comodoro Rivadavia, Argentina",
+    "country": "Argentina",
+    "lat": -45.8641,
+    "lng": -67.4966,
+    "event": "เกิดเหตุระเบิดรุนแรงตามมาด้วยเพลิงไหม้ขนาดใหญ่ที่โรงงานบำบัดและคลังเก็บสารเคมีของบริษัท PECOM ในย่านบาร์ริโอ อินดัสเตรียล เมืองโกโมโดโร ริวาดาเวีย เปลวเพลิงพุ่งสูงกว่า 30 เมตรและกลุ่มควันหนาทึบกระจายไปทั่วพื้นที่จนต้องสั่งปิดการจราจรบนทางหลวงหมายเลข 3 โรงงานแห่งนี้ใช้จัดเก็บและกระจายสารเคมีสำหรับอุตสาหกรรมปิโตรเลียม โดยเบื้องต้นไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต และยังอยู่ระหว่างการตรวจสอบสาเหตุที่แน่ชัด",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://news.az/news/explosion-massive-fire-hit-petrochemical-plant-in-argentina-video"
+  },
+  {
+    "id": 105,
+    "date": "2026-12-02",
+    "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
+    "country": "South Korea",
+    "lat": 36.832,
+    "lng": 127.5966,
+    "event": "เกิดเหตุก๊าซแอมโมเนียประมาณ 500 กิโลกรัมรั่วไหลที่ศูนย์กระจายสินค้าอาหารสดล็อตเต้ในอำเภอชึงพยอง จังหวัดชุงช็องเหนือ โดยมีสาเหตุมาจากข้อต่อท่อและวาล์วของระบบทำความเย็นหลุดออกจากกัน เหตุการณ์นี้ส่งผลให้คนงานได้รับผลกระทบจากการสูดดมก๊าซและได้รับบาดเจ็บเล็กน้อยจำนวน 7 ราย ซึ่งมี 4 รายถูกนำตัวส่งโรงพยาบาล เจ้าหน้าที่สามารถเข้าควบคุมและปิดกั้นจุดรั่วไหลได้สำเร็จภายในเวลาไม่กี่นาที พร้อมประสานงานออกประกาศเตือนให้ประชาชนในพื้นที่ใกล้เคียงหลบอยู่แต่ภายในอาคาร",
+    "fatalities": 0,
+    "injuries": 7,
+    "reference": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188469"
+  },
+  {
+    "id": 104,
     "date": "2026-11-30",
     "location": "Okara District, Punjab, Pakistan",
     "country": "Pakistan",
@@ -12,7 +36,31 @@
     "reference": "https://english.news.cn"
   },
   {
-    "id": 97,
+    "id": 103,
+    "date": "2026-11-29",
+    "location": "Inani, Ukhiya, Cox's Bazar, Bangladesh",
+    "country": "Bangladesh",
+    "lat": 21.2185,
+    "lng": 92.0306,
+    "event": "เกิดเหตุระเบิดและเปลวไฟปะทุขึ้นอย่างกะทันหันที่บ่อก๊าซธรรมชาติอินานี ในอำเภออูคิยา เขตค็อกส์บาซาร์ ขณะที่ทีมเจ้าหน้าที่จากบริษัท BAPEX กำลังลงพื้นที่สำรวจหลังควบคุมเพลิงเดิมที่ลุกไหม้นานหนึ่งเดือนได้เพียงสองวัน เปลวไฟที่ลุกวาบขึ้นมาจากแรงดันก๊าซสะสมใต้ดินส่งผลให้เจ้าหน้าที่และคนงานได้รับบาดเจ็บจากแผลไฟลวกจำนวน 7 ราย",
+    "fatalities": 0,
+    "injuries": 7,
+    "reference": "https://www.tbsnews.net/bangladesh/7-bapex-workers-burnt-explosion-inani-gas-well-999331"
+  },
+  {
+    "id": 102,
+    "date": "2026-11-29",
+    "location": "Elektrotyazhmash-Privod Plant, Lysva, Russia",
+    "country": "Russia",
+    "lat": 58.1061,
+    "lng": 57.8041,
+    "event": "เกิดเหตุเพลิงไหม้ขึ้นภายในโรงงานผลิตเครื่องจักรและอุปกรณ์ไฟฟ้า Elektrotyazhmash-Privod ที่เมืองลิสวา แคว้นเปียร์ม ประเทศรัสเซีย ส่งผลให้มีผู้ได้รับบาดเจ็บ 2 ราย เปลวไฟเริ่มปะทุขึ้นจากโรงปฏิบัติงานแห่งหนึ่งก่อนจะลุกลามไปยังโครงสร้างหลังคาของโรงงาน เจ้าหน้าที่สามารถควบคุมสถานการณ์ไว้ได้โดยที่สาเหตุของการเกิดเพลิงไหม้ยังอยู่ระหว่างการตรวจสอบ",
+    "fatalities": 0,
+    "injuries": 2,
+    "reference": "https://meduza.io/en/news/2026/11/30/fire-at-electrical-equipment-factory-in-russia-s-perm-region-injures-two"
+  },
+  {
+    "id": 101,
     "date": "2026-11-28",
     "location": "Asadabad, Kunar Province, Afghanistan",
     "country": "Afghanistan",
@@ -24,7 +72,31 @@
     "reference": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
   },
   {
-    "id": 96,
+    "id": 100,
+    "date": "2026-11-28",
+    "location": "Asadabad, Afghanistan",
+    "country": "Afghanistan",
+    "lat": 34.8741,
+    "lng": 71.1528,
+    "event": "เกิดเหตุระเบิดอย่างรุนแรงที่คลังเก็บวัตถุระเบิดของบริษัทเหมืองแร่ในพื้นที่ชานเมืองอาซาดาบัด จังหวัดคูนาร์ แรงระเบิดสร้างความเสียหายอย่างหนักแก่อาคารคลังสินค้าและทำให้อาคารโรงเรียนที่ตั้งอยู่ข้างเคียงพังถล่มลงมา ส่งผลให้มีผู้เสียชีวิตอย่างน้อย 10 ราย และได้รับบาดเจ็บประมาณ 110 ราย โดยเจ้าหน้าที่ระบุว่าสาเหตุเกิดจากความประมาทเลินเล่อและขาดมาตรฐานความปลอดภัยในการจัดเก็บวัตถุระเบิดสำหรับงานเหมือง",
+    "fatalities": 10,
+    "injuries": 110,
+    "reference": "https://www.jpost.com/middle-east/article-831154"
+  },
+  {
+    "id": 99,
+    "date": "2026-11-27",
+    "location": "Tank Terminal Moerdijk, Moerdijk, Netherlands",
+    "country": "Netherlands",
+    "lat": 51.6883,
+    "lng": 4.6315,
+    "event": "เกิดเหตุเพลิงไหม้ขนาดใหญ่ที่โกดังและถังเก็บน้ำมันของบริษัท Tank Terminal Moerdijk บริเวณถนน Appelweg ซึ่งเป็นสถานที่จัดเก็บน้ำมันพืชและไขมันพืช เปลวไฟได้ลุกไหม้อย่างรุนแรงจนพวยพุ่งออกมาจากด้านหน้าอาคาร ส่งผลให้เจ้าหน้าที่ต้องระดมรถดับเพลิงจำนวนมากเข้าควบคุมสถานการณ์และปิดกั้นพื้นที่อุตสาหกรรมโดยรอบ โดยไม่มีรายงานผู้บาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.omroepbrabant.nl/nieuws/4597371/grote-brand-in-olieopslagtank-in-moerdijk-vlammen-slaan-uit-hal"
+  },
+  {
+    "id": 98,
     "date": "2026-11-26",
     "location": "Taman Biopolimer, Kerteh, Malaysia",
     "country": "Malaysia",
@@ -36,7 +108,19 @@
     "reference": "https://www.thestar.com.my/news/nation/2026/11/27/two-workers-hurt-in-blast-fire-at-kerteh-waste-processing-plant"
   },
   {
-    "id": 95,
+    "id": 97,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6936,
+    "lng": 100.5975,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 9,
+    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
@@ -48,7 +132,7 @@
     "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
-    "id": 94,
+    "id": 95,
     "date": "2026-11-26",
     "location": "Changzhi Township, Pingtung County, Taiwan",
     "country": "Taiwan",
@@ -58,6 +142,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://www.ftvnews.com.tw/news/detail/2026B26N02M1"
+  },
+  {
+    "id": 94,
+    "date": "2026-11-25",
+    "location": "Weatherford, Texas, United States",
+    "country": "United States",
+    "lat": 32.7562,
+    "lng": -97.8083,
+    "event": "เกิดเหตุเพลิงไหม้และเสียงระเบิดขึ้นที่โรงงานผลิตชิ้นส่วนอากาศยาน Weatherford Aerospace โดยเพลิงได้ลุกไหม้อาคารซ่อมบำรุงและถังพักน้ำเสียอย่างรุนแรง เปลวไฟได้ลุกลามเข้าใกล้ถังเก็บสารเคมีกรดไฮโดรคลอริกและกรดไนตริกจนทำให้ทางการต้องสั่งให้ประชาชนในรัศมี 1 ไมล์หลบภัยในอาคาร แต่ไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.cbsnews.com/texas/news/weatherford-aerospace-fire-shelter-in-place-lifted/"
   },
   {
     "id": 93,
@@ -804,68 +900,7 @@
     "reference": "https://www.newindianexpress.com/states/gujarat/2026/Oct/17/five-killed-five-injured-in-explosion-at-gujarat-chemical-unit"
   },
   {
-
-    "id": 30,
-    "date": "2026-12-02",
-    "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
-    "country": "South Korea",
-    "lat": 36.832,
-    "lng": 127.5966,
-    "event": "เกิดเหตุก๊าซแอมโมเนียประมาณ 500 กิโลกรัมรั่วไหลที่ศูนย์กระจายสินค้าอาหารสดล็อตเต้ในอำเภอชึงพยอง จังหวัดชุงช็องเหนือ โดยมีสาเหตุมาจากข้อต่อท่อและวาล์วของระบบทำความเย็นหลุดออกจากกัน เหตุการณ์นี้ส่งผลให้คนงานได้รับผลกระทบจากการสูดดมก๊าซและได้รับบาดเจ็บเล็กน้อยจำนวน 7 ราย ซึ่งมี 4 รายถูกนำตัวส่งโรงพยาบาล เจ้าหน้าที่สามารถเข้าควบคุมและปิดกั้นจุดรั่วไหลได้สำเร็จภายในเวลาไม่กี่นาที พร้อมประสานงานออกประกาศเตือนให้ประชาชนในพื้นที่ใกล้เคียงหลบอยู่แต่ภายในอาคาร",
-    "fatalities": 0,
-    "injuries": 7,
-    "reference": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188469"
-  },
-  {
-    "id": 29,
-    "date": "2026-11-29",
-    "location": "Elektrotyazhmash-Privod Plant, Lysva, Russia",
-    "country": "Russia",
-    "lat": 58.1061,
-    "lng": 57.8041,
-    "event": "เกิดเหตุเพลิงไหม้ขึ้นภายในโรงงานผลิตเครื่องจักรและอุปกรณ์ไฟฟ้า Elektrotyazhmash-Privod ที่เมืองลิสวา แคว้นเปียร์ม ประเทศรัสเซีย ส่งผลให้มีผู้ได้รับบาดเจ็บ 2 ราย เปลวไฟเริ่มปะทุขึ้นจากโรงปฏิบัติงานแห่งหนึ่งก่อนจะลุกลามไปยังโครงสร้างหลังคาของโรงงาน เจ้าหน้าที่สามารถควบคุมสถานการณ์ไว้ได้โดยที่สาเหตุของการเกิดเพลิงไหม้ยังอยู่ระหว่างการตรวจสอบ",
-    "fatalities": 0,
-    "injuries": 2,
-    "reference": "https://meduza.io/en/news/2026/11/30/fire-at-electrical-equipment-factory-in-russia-s-perm-region-injures-two"
-  },
-  {
-    "id": 28,
-    "date": "2026-11-28",
-    "location": "Asadabad, Afghanistan",
-    "country": "Afghanistan",
-    "lat": 34.8741,
-    "lng": 71.1528,
-    "event": "เกิดเหตุระเบิดอย่างรุนแรงที่คลังเก็บวัตถุระเบิดของบริษัทเหมืองแร่ในพื้นที่ชานเมืองอาซาดาบัด จังหวัดคูนาร์ แรงระเบิดสร้างความเสียหายอย่างหนักแก่อาคารคลังสินค้าและทำให้อาคารโรงเรียนที่ตั้งอยู่ข้างเคียงพังถล่มลงมา ส่งผลให้มีผู้เสียชีวิตอย่างน้อย 10 ราย และได้รับบาดเจ็บประมาณ 110 ราย โดยเจ้าหน้าที่ระบุว่าสาเหตุเกิดจากความประมาทเลินเล่อและขาดมาตรฐานความปลอดภัยในการจัดเก็บวัตถุระเบิดสำหรับงานเหมือง",
-    "fatalities": 10,
-    "injuries": 110,
-    "reference": "https://www.jpost.com/middle-east/article-831154"
-  },
-  {
-    "id": 27,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
-    "lat": 13.6936,
-    "lng": 100.5975,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
-    "fatalities": 1,
-    "injuries": 9,
-    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
-  },
-  {
-    "id": 26,
-    "date": "2026-11-25",
-    "location": "Weatherford, Texas, United States",
-    "country": "United States",
-    "lat": 32.7562,
-    "lng": -97.8083,
-    "event": "เกิดเหตุเพลิงไหม้และเสียงระเบิดขึ้นที่โรงงานผลิตชิ้นส่วนอากาศยาน Weatherford Aerospace โดยเพลิงได้ลุกไหม้อาคารซ่อมบำรุงและถังพักน้ำเสียอย่างรุนแรง เปลวไฟได้ลุกลามเข้าใกล้ถังเก็บสารเคมีกรดไฮโดรคลอริกและกรดไนตริกจนทำให้ทางการต้องสั่งให้ประชาชนในรัศมี 1 ไมล์หลบภัยในอาคาร แต่ไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
-    "fatalities": 0,
-    "injuries": 0,
-    "reference": "https://www.cbsnews.com/texas/news/weatherford-aerospace-fire-shelter-in-place-lifted/"
-  },
-  {
-    "id": 25,
+    "id": 31,
     "date": "2026-10-16",
     "location": "SynZeal Pharmachem, Saykha GIDC, Bharuch, India",
     "country": "India",
