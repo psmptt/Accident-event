@@ -1,6 +1,18 @@
 [
   {
-    "id": 106,
+    "id": 108,
+    "date": "2026-12-03",
+    "location": "Jurong Island, Singapore",
+    "country": "Singapore",
+    "lat": 1.2595,
+    "lng": 103.6744,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นภายในไซโลเก็บวัตถุดิบชีวมวลของโรงงาน TP Utilities บนเกาะจูร่ง แรงระเบิดทำให้ฝาปิดไซโลหลุดกระเด็นและเกิดไฟไหม้คุกรุ่นอยู่ภายใน ส่งผลให้มีคนงานเสียชีวิต 1 ราย และได้รับบาดเจ็บอีก 6 ราย โดยกระทรวงแรงงานสิงคโปร์ได้สั่งระงับการดำเนินงานเกี่ยวกับชีวมวลในโรงงานดังกล่าวทันทีเพื่อสอบสวนหาสาเหตุ",
+    "fatalities": 1,
+    "injuries": 6,
+    "reference": "https://www.malaymail.com/news/singapore/2026/12/04/singapore-jurong-island-silo-fire-kills-one-leaves-six-workers-hospitalised/199341"
+  },
+  {
+    "id": 107,
     "date": "2026-12-03",
     "location": "Barrio Industrial, Comodoro Rivadavia, Argentina",
     "country": "Argentina",
@@ -12,7 +24,7 @@
     "reference": "https://news.az/news/explosion-massive-fire-hit-petrochemical-plant-in-argentina-video"
   },
   {
-    "id": 105,
+    "id": 106,
     "date": "2026-12-02",
     "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
     "country": "South Korea",
@@ -22,6 +34,18 @@
     "fatalities": 0,
     "injuries": 7,
     "reference": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188469"
+  },
+  {
+    "id": 105,
+    "date": "2026-12-02",
+    "location": "Comodoro Rivadavia, Argentina",
+    "country": "Argentina",
+    "lat": -45.8647,
+    "lng": -67.4966,
+    "event": "เกิดเหตุระเบิดรุนแรงหลายครั้งและเพลิงไหม้ขนาดใหญ่ที่โรงงานผลิตและจัดเก็บสารเคมีของบริษัท Pecom ในนิคมอุตสาหกรรมเมืองโกโมโดโรริบาดาเบีย เปลวเพลิงสูงกว่า 30 เมตรและเผาทำลายยานพาหนะราว 40 คันเสียหายอย่างหนัก อย่างไรก็ตามไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิตเนื่องจากคนงานสามารถอพยพออกจากพื้นที่ได้ทันเวลา",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.telesurenglish.net/fire-and-explosions-hit-pecom-chemical-plant-in-argentina/"
   },
   {
     "id": 104,
@@ -112,24 +136,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6936,
-    "lng": 100.5975,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
-    "fatalities": 1,
-    "injuries": 9,
-    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6963,
     "lng": 100.5964,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
     "fatalities": 0,
     "injuries": 9,
     "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6936,
+    "lng": 100.5975,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 9,
+    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
   },
   {
     "id": 95,
