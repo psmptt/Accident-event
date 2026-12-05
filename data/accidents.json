@@ -1,6 +1,30 @@
 [
   {
-    "id": 108,
+    "id": 111,
+    "date": "2026-12-04",
+    "location": "Surajpur Site-B, Greater Noida, India",
+    "country": "India",
+    "lat": 28.5355,
+    "lng": 77.491,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงและถังสารเคมีระเบิดที่โรงงานสารเคมีในเขตอุตสาหกรรม Site-B ย่านซูรัจปูร์ เมืองเกรเทอร์โนอีดา รัฐอุตตรประเทศ เปลวเพลิงลุกลามอย่างรวดเร็วเนื่องจากมีสารเคมีไวไฟจำนวนมาก ทำให้มีคนงานเสียชีวิต 1 ราย และบาดเจ็บ 3 ราย โดยเจ้าหน้าที่ต้องระดมรถดับเพลิงถึง 26 คันเข้าควบคุมสถานการณ์",
+    "fatalities": 1,
+    "injuries": 3,
+    "reference": "https://www.etvbharat.com/en/!state/1-killed-5-injured-in-greater-noida-chemical-factory-blaze-separate-fire-erupts-in-shanty-cluster-enn26120405230"
+  },
+  {
+    "id": 110,
+    "date": "2026-12-03",
+    "location": "Russian Federal Nuclear Center (RFNC-VNIIEF), Sarov, Russia",
+    "country": "Russia",
+    "lat": 54.9344,
+    "lng": 43.3242,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ที่โรงงานผลิตอาวุธตามแบบในเขตพื้นที่นอกกระบวนการนิวเคลียร์ ภายในศูนย์วิจัยนิวเคลียร์แห่งชาติรัสเซีย (RFNC-VNIIEF) เมืองซารอฟ จังหวัดนิจนีนอฟโกรอด สาเหตุเกิดจากการระเบิดขึ้นเองของดินปืนระหว่างการปฏิบัติงานตามกำหนดการ ส่งผลให้มีคนงานเสียชีวิต 5 ราย โดยทางการรัสเซียและหน่วยงานตรวจสอบระหว่างประเทศยืนยันว่าไม่มีการรั่วไหลของสารกัมมันตรังสี",
+    "fatalities": 5,
+    "injuries": 0,
+    "reference": "https://www.theguardian.com/world/2026/dec/04/five-killed-in-fire-at-russian-nuclear-research-centre"
+  },
+  {
+    "id": 109,
     "date": "2026-12-03",
     "location": "Jurong Island, Singapore",
     "country": "Singapore",
@@ -12,7 +36,7 @@
     "reference": "https://www.malaymail.com/news/singapore/2026/12/04/singapore-jurong-island-silo-fire-kills-one-leaves-six-workers-hospitalised/199341"
   },
   {
-    "id": 107,
+    "id": 108,
     "date": "2026-12-03",
     "location": "Barrio Industrial, Comodoro Rivadavia, Argentina",
     "country": "Argentina",
@@ -22,6 +46,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://news.az/news/explosion-massive-fire-hit-petrochemical-plant-in-argentina-video"
+  },
+  {
+    "id": 107,
+    "date": "2026-12-03",
+    "location": "Ali Fashion, Gazipur, Bangladesh",
+    "country": "Bangladesh",
+    "lat": 23.9788,
+    "lng": 90.4132,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ที่โรงงานตัดเย็บเสื้อผ้าอาลีแฟชั่น ในย่านบาโรบารี เมืองกาซิปุระ สาเหตุเกิดจากการระเบิดของหม้อต้มไอน้ำหรือถังแก๊สบนชั้นสองของอาคารโรงงาน แรงระเบิดและไฟไหม้ทำให้คนงานถูกไฟลวกได้รับบาดเจ็บสาหัส 9 ราย ซึ่งต่อมามีผู้เสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 8,
+    "reference": "https://www.thedailystar.net/news/bangladesh/accidents-and-fires/news/nine-workers-burnt-boiler-explosion-fire-gazipur-garment-factory-4050726"
   },
   {
     "id": 106,
@@ -136,24 +172,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
