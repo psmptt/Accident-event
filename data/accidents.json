@@ -1,6 +1,6 @@
 [
   {
-    "id": 112,
+    "id": 114,
     "date": "2026-12-05",
     "location": "Pertamina Refinery, Balikpapan, Indonesia",
     "country": "Indonesia",
@@ -12,7 +12,7 @@
     "reference": "https://jakartaglobe.id/news/fire-breaks-out-at-pertamina-refinery-in-balikpapan"
   },
   {
-    "id": 111,
+    "id": 113,
     "date": "2026-12-04",
     "location": "Surajpur Site-B, Greater Noida, India",
     "country": "India",
@@ -24,7 +24,7 @@
     "reference": "https://www.etvbharat.com/en/!state/1-killed-5-injured-in-greater-noida-chemical-factory-blaze-separate-fire-erupts-in-shanty-cluster-enn26120405230"
   },
   {
-    "id": 110,
+    "id": 112,
     "date": "2026-12-03",
     "location": "Russian Federal Nuclear Center (RFNC-VNIIEF), Sarov, Russia",
     "country": "Russia",
@@ -36,7 +36,19 @@
     "reference": "https://www.theguardian.com/world/2026/dec/04/five-killed-in-fire-at-russian-nuclear-research-centre"
   },
   {
-    "id": 109,
+    "id": 111,
+    "date": "2026-12-03",
+    "location": "Las Claritas, Venezuela",
+    "country": "Venezuela",
+    "lat": 6.1833,
+    "lng": -61.4167,
+    "event": "เกิดเหตุดินและหินถล่มทับคนงานที่เหมืองทองคำแบบเปิดเรลาเบ บลังโก บริเวณหลักกิโลเมตรที่ 88 ใกล้เมืองลัสกลาริตัส เทศบาลซีฟอนเตส รัฐโบลิบาร์ สาเหตุคาดว่าเกิดจากการใช้สายฉีดน้ำแรงดันสูงเพื่อกัดเซาะหน้าดินจนทำให้ผนังดินพังถล่มลงมา ส่งผลให้คนงานเหมืองเสียชีวิต 2 ราย และมีผู้ได้รับบาดเจ็บบริเวณขาอีก 1 ราย",
+    "fatalities": 2,
+    "injuries": 1,
+    "reference": "https://elpitazo.net/sucesos/mueren-dos-mineros-en-derrumbe-en-mina-de-bolivar/"
+  },
+  {
+    "id": 110,
     "date": "2026-12-03",
     "location": "Jurong Island, Singapore",
     "country": "Singapore",
@@ -48,7 +60,7 @@
     "reference": "https://www.malaymail.com/news/singapore/2026/12/04/singapore-jurong-island-silo-fire-kills-one-leaves-six-workers-hospitalised/199341"
   },
   {
-    "id": 108,
+    "id": 109,
     "date": "2026-12-03",
     "location": "Barrio Industrial, Comodoro Rivadavia, Argentina",
     "country": "Argentina",
@@ -60,7 +72,7 @@
     "reference": "https://news.az/news/explosion-massive-fire-hit-petrochemical-plant-in-argentina-video"
   },
   {
-    "id": 107,
+    "id": 108,
     "date": "2026-12-03",
     "location": "Ali Fashion, Gazipur, Bangladesh",
     "country": "Bangladesh",
@@ -72,7 +84,7 @@
     "reference": "https://www.thedailystar.net/news/bangladesh/accidents-and-fires/news/nine-workers-burnt-boiler-explosion-fire-gazipur-garment-factory-4050726"
   },
   {
-    "id": 106,
+    "id": 107,
     "date": "2026-12-02",
     "location": "Lotte Fresh Quality Innovation Center, Jeungpyeong-gun, South Korea",
     "country": "South Korea",
@@ -84,7 +96,7 @@
     "reference": "https://www.cj-ilbo.com/news/articleView.html?idxno=1188469"
   },
   {
-    "id": 105,
+    "id": 106,
     "date": "2026-12-02",
     "location": "Comodoro Rivadavia, Argentina",
     "country": "Argentina",
@@ -94,6 +106,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://www.telesurenglish.net/fire-and-explosions-hit-pecom-chemical-plant-in-argentina/"
+  },
+  {
+    "id": 105,
+    "date": "2026-12-01",
+    "location": "Paz de Río, Colombia",
+    "country": "Colombia",
+    "lat": 5.9869,
+    "lng": -72.7531,
+    "event": "เกิดเหตุระเบิดรุนแรงขึ้นภายในเหมืองถ่านหินใต้ดิน 3 แห่งที่เชื่อมต่อกัน ได้แก่ เหมืองกัวดาลูเป 1, 2 และ 3 ในพื้นที่ชนบทซีบารีอา เทศบาลปัซเดริโอ จังหวัดโบยากา แรงระเบิดส่งผลให้คนงานและเจ้าของเหมืองเสียชีวิตรวม 3 ราย โดยข้อสันนิษฐานเบื้องต้นคาดว่าเกิดจากการสะสมตัวของก๊าซไวไฟใต้ดินอย่างกะทันหัน",
+    "fatalities": 3,
+    "injuries": 0,
+    "reference": "https://www.elespectador.com/colombia/mas-regiones/explosion-en-tres-minas-conectadas-de-boyaca-deja-tres-trabajadores-muertos/"
   },
   {
     "id": 104,
@@ -184,24 +208,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
