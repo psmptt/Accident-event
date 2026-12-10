@@ -1,5 +1,53 @@
 [
   {
+    "id": 119,
+    "date": "2026-12-10",
+    "location": "AC Hargreaves, Seventeen Mile Rocks, Brisbane, Australia",
+    "country": "Australia",
+    "lat": -27.535,
+    "lng": 152.9508,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงที่คลังสินค้าของบริษัทวิศวกรรมไฟฟ้า AC Hargreaves บนถนน Hasp Street ในย่าน Seventeen Mile Rocks เมืองบริสเบน โดยเปลวเพลิงที่โหมกระหน่ำส่งผลให้โครงสร้างหลังคาบางส่วนพังถล่มลงมา เจ้าหน้าที่ตำรวจต้องประกาศเขตสถานการณ์ฉุกเฉินและสั่งปิดกั้นพื้นที่โดยรอบเนื่องจากมีควันหนาทึบปกคลุม เหตุการณ์นี้ไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต ส่วนสาเหตุเพลิงไหม้ยังอยู่ระหว่างการสืบสวน",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://7news.com.au/news/brisbane/pspa-declared-as-fire-tears-through-electrical-warehouse-in-brisbanes-seventeen-mile-rocks-c-23278324"
+  },
+  {
+    "id": 118,
+    "date": "2026-12-09",
+    "location": "San Jose, United States",
+    "country": "United States",
+    "lat": 37.3195,
+    "lng": -121.8647,
+    "event": "เกิดเหตุเพลิงไหม้ระดับ 5 สัญญาณเตือนภัยที่โกดังสินค้าบนถนนเซาท์เทนธ์ ในเมืองแซนโฮเซ รัฐแคลิฟอร์เนีย อาคารดังกล่าวมีผู้เช่าหลายรายทั้งธุรกิจงานไม้ อู่ซ่อมรถยนต์ และงานตัดหิน ทำให้มีเชื้อเพลิงและสารติดไฟจำนวนมาก เพลิงไหม้ส่งผลให้โครงสร้างหลังคาโกดังพังถล่มลงมาเกือบทั้งหมด แต่ไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.cbsnews.com/sanfrancisco/news/san-jose-warehouse-fire-spartan-keyes-4-alarm/"
+  },
+  {
+    "id": 117,
+    "date": "2026-12-08",
+    "location": "Rotterdam, Netherlands",
+    "country": "Netherlands",
+    "lat": 51.8785,
+    "lng": 4.2887,
+    "event": "เกิดอุบัติเหตุสารเคมีและก๊าซรั่วไหลที่โรงกลั่นน้ำมันเอสโซ่บนถนนบอตเลกเวกในเขตท่าเรือรอตเตอร์ดัม ส่งผลให้มีคนงานได้รับบาดเจ็บจากแผลไหม้ 1 ราย เหตุการณ์เกิดจากวาล์วท่อส่งเปิดออกโดยไม่ตั้งใจระหว่างการซ่อมบำรุง ทำให้โซดาไฟและก๊าซไฮโดรเจนรั่วไหลจนเกิดการลุกไหม้ ก่อนที่เจ้าหน้าที่จะควบคุมสถานการณ์ได้",
+    "fatalities": 0,
+    "injuries": 1,
+    "reference": "https://nltimes.nl/2026/12/08/second-hydrogen-incident-48-hours-injures-one-rotterdam-port"
+  },
+  {
+    "id": 116,
+    "date": "2026-12-08",
+    "location": "Narela, New Delhi, India",
+    "country": "India",
+    "lat": 28.8427,
+    "lng": 77.0926,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงที่โรงงานผลิตรองเท้าในนิคมอุตสาหกรรมนาเรลา กรุงนิวเดลี โดยเปลวไฟเริ่มลุกไหม้จากชั้นบนสุดของอาคารก่อนลุกลามไปยังอาคารข้างเคียง เจ้าหน้าที่ดับเพลิงระดมรถดับเพลิงกว่า 23 คันเข้าควบคุมเพลิงเป็นเวลากว่า 3 ชั่วโมง คนงานทั้งหมดได้รับการอพยพอย่างปลอดภัยและไม่มีผู้เสียชีวิตหรือบาดเจ็บ",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://timesofindia.indiatimes.com/city/delhi/fire-breaks-out-at-a-footwear-factory-in-narela/articleshow/136571531.cms"
+  },
+  {
     "id": 115,
     "date": "2026-12-06",
     "location": "Maasvlakte, Port of Rotterdam, Netherlands",
@@ -220,24 +268,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
