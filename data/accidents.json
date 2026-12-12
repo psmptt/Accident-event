@@ -1,6 +1,30 @@
 [
   {
-    "id": 120,
+    "id": 124,
+    "date": "2026-12-12",
+    "location": "Prva Iskra Namenska, Barič, Serbia",
+    "country": "Serbia",
+    "lat": 44.6522,
+    "lng": 20.2594,
+    "event": "เกิดเหตุระเบิดรุนแรงหลายครั้งที่โรงงานผลิตวัตถุระเบิดทางทหาร Prva Iskra Namenska ในเมืองบาริช ชานกรุงเบลเกรด ทำให้เกิดเพลิงไหม้ลุกลามไปยังโรงงานข้างเคียงและบ้านเรือนประชาชน แรงสั่นสะเทือนจากการระเบิดตรวจวัดได้ขนาด 2.8 ถึง 3.1 ตามมาตราริกเตอร์ ส่งผลให้ทางการสั่งอพยพประชาชนในพื้นที่โดยรอบทันที ส่วนสาเหตุของอุบัติเหตุยังอยู่ระหว่างการสอบสวน",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-defense-factory-explosion/"
+  },
+  {
+    "id": 123,
+    "date": "2026-12-12",
+    "location": "Harman Finochem Limited, Chhatrapati Sambhajinagar, India",
+    "country": "India",
+    "lat": 19.884,
+    "lng": 75.3806,
+    "event": "เกิดเหตุกรดไนทริกรั่วไหลจากท่อส่งสารเคมีภายในโรงงานผลิตวัตถุดิบทางเภสัชกรรม Harman Finochem Limited ในเขตนิคมอุตสาหกรรม Chikalthana MIDC ไอระเหยของสารเคมีพิษแพร่กระจายไปทั่วพื้นที่ขณะคนงานกำลังเปลี่ยนกะทำงาน ส่งผลให้มีผู้สูดดมสารพิษจนหมดสติและขาดอากาศหายใจ เสียชีวิต 5 ราย และได้รับบาดเจ็บ 8 ราย",
+    "fatalities": 5,
+    "injuries": 8,
+    "reference": "https://www.ndtv.com/india-news/5-killed-in-maharashtra-gas-leak-10-days-after-company-got-pollution-board-clearance-12453192"
+  },
+  {
+    "id": 122,
     "date": "2026-12-10",
     "location": "Pydibhimavaram, India",
     "country": "India",
@@ -12,7 +36,19 @@
     "reference": "https://newsmeter.in/crime/srikakulam-blast-rips-through-waste-tank-at-dr-reddys-labs-facility-no-injuries-449644"
   },
   {
-    "id": 119,
+    "id": 121,
+    "date": "2026-12-10",
+    "location": "Ningbo Deye Technology Workshop, Ningbo, China",
+    "country": "China",
+    "lat": 29.9044,
+    "lng": 121.8443,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงที่โรงงานผลิตของบริษัท Ningbo Deye Technology และบริษัทบรรจุภัณฑ์ข้างเคียงในเขตเป่ยหลุน เมืองหนิงปัว มณฑลเจ้อเจียง ประเทศจีน เปลวไฟลุกลามอย่างรวดเร็วเนื่องจากโรงงานมีการจัดเก็บวัสดุไวไฟ เช่น โฟมพอลิเอทิลีน (EPE) ในปริมาณมาก ส่งผลให้มีผู้เสียชีวิต 3 ราย และมีผู้ได้รับบาดเจ็บ 33 ราย โดยสาเหตุอยู่ระหว่างการสืบสวน",
+    "fatalities": 3,
+    "injuries": 33,
+    "reference": "https://www.straitstimes.com/asia/east-asia/investigations-under-way-into-deadly-blaze-that-killed-3-injured-33-in-chinas-ningbo"
+  },
+  {
+    "id": 120,
     "date": "2026-12-10",
     "location": "AC Hargreaves, Seventeen Mile Rocks, Brisbane, Australia",
     "country": "Australia",
@@ -24,7 +60,7 @@
     "reference": "https://7news.com.au/news/brisbane/pspa-declared-as-fire-tears-through-electrical-warehouse-in-brisbanes-seventeen-mile-rocks-c-23278324"
   },
   {
-    "id": 118,
+    "id": 119,
     "date": "2026-12-09",
     "location": "San Jose, United States",
     "country": "United States",
@@ -36,7 +72,7 @@
     "reference": "https://www.cbsnews.com/sanfrancisco/news/san-jose-warehouse-fire-spartan-keyes-4-alarm/"
   },
   {
-    "id": 117,
+    "id": 118,
     "date": "2026-12-08",
     "location": "Rotterdam, Netherlands",
     "country": "Netherlands",
@@ -48,7 +84,7 @@
     "reference": "https://nltimes.nl/2026/12/08/second-hydrogen-incident-48-hours-injures-one-rotterdam-port"
   },
   {
-    "id": 116,
+    "id": 117,
     "date": "2026-12-08",
     "location": "Narela, New Delhi, India",
     "country": "India",
@@ -58,6 +94,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://timesofindia.indiatimes.com/city/delhi/fire-breaks-out-at-a-footwear-factory-in-narela/articleshow/136571531.cms"
+  },
+  {
+    "id": 116,
+    "date": "2026-12-07",
+    "location": "Tarlaagzi Mine, Amasra, Turkey",
+    "country": "Turkey",
+    "lat": 41.7489,
+    "lng": 32.3864,
+    "event": "เกิดเหตุก๊าซมีเทนระเบิดใต้ดินส่งผลให้โครงสร้างอุโมงค์ถล่มลงมาบางส่วนที่เหมืองถ่านหินของบริษัท HEMA ใกล้หมู่บ้าน Tarlaagzi ในเขต Amasra จังหวัด Bartin ทางตอนเหนือของประเทศตุรกี เหตุการณ์เกิดขึ้นที่ระดับความลึกประมาณ 410 เมตรขณะมีคนงานอยู่ในเหมือง 60 ราย ส่งผลให้มีคนงานเสียชีวิต 3 ราย และได้รับบาดเจ็บ 13 ราย",
+    "fatalities": 3,
+    "injuries": 13,
+    "reference": "https://www.turkishminute.com/2026/12/11/turkey-mine-blast-deaths-rise-to-three-court-jails-four-officials/"
   },
   {
     "id": 115,
@@ -280,24 +328,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
