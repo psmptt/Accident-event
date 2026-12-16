@@ -1,5 +1,41 @@
 [
   {
+    "id": 128,
+    "date": "2026-12-16",
+    "location": "Ein Vered, Israel",
+    "country": "Israel",
+    "lat": 32.2645,
+    "lng": 34.9307,
+    "event": "เกิดเหตุเพลิงไหม้โกดังเกษตรกรรมข้ามคืนที่โมชาฟ เอน เวเรด ทางตอนกลางของประเทศอิสราเอล ส่งผลให้แรงงานต่างชาติ 2 รายติดอยู่ภายในและเสียชีวิตในที่เกิดเหตุ เจ้าหน้าที่กู้ภัยและดับเพลิงเข้าควบคุมสถานการณ์ได้ในเวลาต่อมา ขณะที่สาเหตุของการเกิดเพลิงไหม้ยังอยู่ระหว่างการสอบสวน",
+    "fatalities": 2,
+    "injuries": 0,
+    "reference": "https://www.timesofisrael.com/liveblog_entry/two-dead-following-warehouse-fire-in-central-israel-overnight/"
+  },
+  {
+    "id": 127,
+    "date": "2026-12-16",
+    "location": "Barangay Paliparan 1, Dasmariñas City, Philippines",
+    "country": "Philippines",
+    "lat": 14.2872,
+    "lng": 120.9873,
+    "event": "เกิดเหตุเพลิงไหม้โกดังเก็บพัสดุในบารังไก ปาลิปารัน 1 เมืองดาสมารินยัส จังหวัดคาบีเต ประเทศฟิลิปปินส์ เปลวเพลิงได้ลุกลามสร้างความเสียหายแก่อาคาร 3 หลังภายในพื้นที่ เจ้าหน้าที่ดับเพลิงได้ยกระดับการเตือนภัยถึงระดับ 3 เพื่อระดมกำลังเข้าควบคุมสถานการณ์ โดยเบื้องต้นไม่มีรายงานผู้เสียชีวิตหรือได้รับบาดเจ็บ",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://mb.com.ph/2026/12/16/fire-hits-parcel-warehouse-in-dasmarinas"
+  },
+  {
+    "id": 126,
+    "date": "2026-12-13",
+    "location": "Kulti, India",
+    "country": "India",
+    "lat": 23.7011,
+    "lng": 86.8598,
+    "event": "เกิดเหตุระเบิดรุนแรงใต้ดินขึ้นที่เหมืองถ่านหินชินาคูริ หมายเลข 3 (Chinakuri No. 3 Colliery) ในพื้นที่กุลตี ใกล้เมืองอาซันโซล รัฐเบงกอลตะวันตก แรงระเบิดส่งผลให้คนงานเหมืองเสียชีวิตอย่างน้อย 18 ราย และติดค้างอยู่ใต้ดินลึกกว่า 340 เมตรอีกหลายสิบคน โดยรายงานเบื้องต้นระบุว่าสาเหตุเกิดจากการสะสมและการรั่วไหลของก๊าซมีเทนในระหว่างการขุดเจาะถ่านหิน",
+    "fatalities": 18,
+    "injuries": 5,
+    "reference": "https://www.theguardian.com/world/2026/dec/15/teams-race-to-rescue-at-least-50-trapped-miners-after-india-coalmine-blast"
+  },
+  {
     "id": 125,
     "date": "2026-12-12",
     "location": "Prva Iskra Namenska, Barič, Serbia",
@@ -340,24 +376,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
