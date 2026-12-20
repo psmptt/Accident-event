@@ -1,5 +1,29 @@
 [
   {
+    "id": 131,
+    "date": "2026-12-20",
+    "location": "Ichhapore, Surat, India",
+    "country": "India",
+    "lat": 21.1614,
+    "lng": 72.7161,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงที่โรงงานและโกดังเก็บเฟอร์นิเจอร์ Vovla Furniture ภายในนิคมอุตสาหกรรมสิ่งทอ RJD บริเวณย่านอิชฮาปูร์ เมืองสุราต รัฐคุชราต ส่งผลให้คนงานที่พักผ่อนอยู่ภายในอาคารถูกไฟคลอกและสูดดมก๊าซคาร์บอนมอนอกไซด์จนขาดอากาศหายใจเสียชีวิต 9 ราย และได้รับบาดเจ็บอีก 11 ราย เบื้องต้นเจ้าหน้าที่ตำรวจสันนิษฐานว่าสาเหตุอาจเกิดจากไฟฟ้าลัดวงจรภายในอาคาร",
+    "fatalities": 9,
+    "injuries": 11,
+    "reference": "https://www.ndtv.com/india-news/9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321"
+  },
+  {
+    "id": 130,
+    "date": "2026-12-19",
+    "location": "Safran Landing Systems Plant, Molsheim, France",
+    "country": "France",
+    "lat": 48.5414,
+    "lng": 7.4925,
+    "event": "เกิดเหตุเพลิงไหม้ขึ้นที่โรงงานผลิตและซ่อมบำรุงชิ้นส่วนอากาศยานของบริษัทซาฟราน (Safran Landing Systems) ในเมืองโมลส์ไฮม์ ซึ่งได้รับการจัดอันดับเป็นพื้นที่อุตสาหกรรมความเสี่ยงสูงระดับ Seveso เพลิงได้ลุกไหม้บริเวณโกดังเก็บสารเคมีประเภทกรด ตัวทำละลาย น้ำมัน และสี ส่งผลให้มีผู้ได้รับบาดเจ็บเล็กน้อย 4 ราย โดยเจ้าหน้าที่สามารถควบคุมเพลิงไว้ได้และตรวจไม่พบสารพิษเจือปนในอากาศ",
+    "fatalities": 0,
+    "injuries": 4,
+    "reference": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/"
+  },
+  {
     "id": 129,
     "date": "2026-12-16",
     "location": "Ein Vered, Israel",
@@ -388,24 +412,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
