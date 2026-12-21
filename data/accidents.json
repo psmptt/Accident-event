@@ -1,6 +1,6 @@
 [
   {
-    "id": 131,
+    "id": 134,
     "date": "2026-12-20",
     "location": "Ichhapore, Surat, India",
     "country": "India",
@@ -12,7 +12,7 @@
     "reference": "https://www.ndtv.com/india-news/9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321"
   },
   {
-    "id": 130,
+    "id": 133,
     "date": "2026-12-19",
     "location": "Safran Landing Systems Plant, Molsheim, France",
     "country": "France",
@@ -24,7 +24,7 @@
     "reference": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/"
   },
   {
-    "id": 129,
+    "id": 132,
     "date": "2026-12-16",
     "location": "Ein Vered, Israel",
     "country": "Israel",
@@ -36,7 +36,7 @@
     "reference": "https://www.timesofisrael.com/liveblog_entry/two-dead-following-warehouse-fire-in-central-israel-overnight/"
   },
   {
-    "id": 128,
+    "id": 131,
     "date": "2026-12-16",
     "location": "Channelview, Texas, United States",
     "country": "United States",
@@ -48,7 +48,7 @@
     "reference": "https://apnews.com/article/houston-channelview-plant-fire-lyondellbasell-texas"
   },
   {
-    "id": 127,
+    "id": 130,
     "date": "2026-12-16",
     "location": "Barangay Paliparan 1, Dasmariñas City, Philippines",
     "country": "Philippines",
@@ -58,6 +58,42 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://mb.com.ph/2026/12/16/fire-hits-parcel-warehouse-in-dasmarinas"
+  },
+  {
+    "id": 129,
+    "date": "2026-12-14",
+    "location": "Lakeville, Minnesota, United States",
+    "country": "United States",
+    "lat": 44.6497,
+    "lng": -93.2427,
+    "event": "เกิดเหตุเพลิงไหม้ระดับสองเผาทำลายโกดังของบริษัท Dunham Brothers Wood Recycling ในเมืองเลกวิลล์ รัฐมินนิโซตา อาคารดังกล่าวใช้เป็นที่จัดเก็บพาเลทไม้และบดขี้เลื่อยซึ่งเป็นเชื้อเพลิงอย่างดีจนถูกไฟไหม้วอดเสียหายทั้งหลัง เหตุการณ์นี้ไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต และเจ้าหน้าที่กำลังเร่งสอบสวนหาสาเหตุเพลิงไหม้",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.cbsnews.com/minnesota/news/lakeville-recycling-warehouse-destroyed-by-fire-city-officials-say/"
+  },
+  {
+    "id": 128,
+    "date": "2026-12-14",
+    "location": "Korangi, Karachi, Pakistan",
+    "country": "Pakistan",
+    "lat": 24.8333,
+    "lng": 67.1167,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงที่โกดังเก็บกระดาษแข็งในย่านโครางกี เมืองการาจี ประเทศปากีสถาน ส่งผลให้อาคารได้รับความเสียหายอย่างหนัก หน่วยกู้ภัยพบคนงานเสียชีวิตติดอยู่ภายในซากอาคาร 2 ราย และได้รับบาดเจ็บอีก 1 ราย ส่วนสาเหตุของการเกิดเพลิงไหม้อยู่ระหว่างการสอบสวนของเจ้าหน้าที่ท้องถิ่น",
+    "fatalities": 2,
+    "injuries": 1,
+    "reference": "https://arab.news/vf6zs"
+  },
+  {
+    "id": 127,
+    "date": "2026-12-14",
+    "location": "Ban Pho, Chachoengsao, Thailand",
+    "country": "Thailand",
+    "lat": 13.6268,
+    "lng": 100.9922,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงระดับ 5 ที่โกดังจัดเก็บสารเคมีของบริษัท คาร์โก้เคมีเคิล จำกัด ซึ่งเป็นโรงงานผลิตและจัดเก็บทินเนอร์ในอำเภอบ้านโพธิ์ จังหวัดฉะเชิงเทรา เปลวเพลิงทำให้เกิดกลุ่มควันดำหนาทึบและมีเสียงระเบิดดังขึ้นเป็นระยะ มีรายงานผู้ได้รับบาดเจ็บ 1 รายจากการเป็นลมหมดสติและไม่มีผู้เสียชีวิต โดยต้นเพลิงเกิดขึ้นระหว่างการเคลื่อนย้ายและแบ่งบรรจุสารเคมีที่มีส่วนผสมของทินเนอร์",
+    "fatalities": 0,
+    "injuries": 1,
+    "reference": "https://www.nationthailand.com/news/general/40044199"
   },
   {
     "id": 126,
@@ -412,24 +448,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6936,
-    "lng": 100.5975,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
-    "fatalities": 1,
-    "injuries": 9,
-    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6963,
     "lng": 100.5964,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
     "fatalities": 0,
     "injuries": 9,
     "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6936,
+    "lng": 100.5975,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 9,
+    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
   },
   {
     "id": 95,
