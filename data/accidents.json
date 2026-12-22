@@ -1,6 +1,18 @@
 [
   {
-    "id": 134,
+    "id": 136,
+    "date": "2026-12-22",
+    "location": "Ecotech-12, Greater Noida, India",
+    "country": "India",
+    "lat": 28.6025,
+    "lng": 77.4513,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงขึ้นที่โรงพิมพ์แห่งหนึ่งในเขตนิคมอุตสาหกรรม Ecotech-12 เมืองเกรเทอร์โนอิดา รัฐอุตตรประเทศ ส่งผลให้เปลวเพลิงลุกท่วมตัวอาคารอย่างหนัก เจ้าหน้าที่ดับเพลิงได้ระดมรถน้ำจำนวน 8 คันเข้าฉีดสกัดเพลิงเพื่อไม่ให้ลุกลาม เบื้องต้นไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต โดยเจ้าหน้าที่ยังอยู่ระหว่างการตรวจสอบหาสาเหตุของการเกิดเพลิงไหม้",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://timesofindia.indiatimes.com/city/noida/massive-fire-engulfs-printing-press-in-greater-noida-firefighting-teams-battle-flames/articleshow/136941318.cms"
+  },
+  {
+    "id": 135,
     "date": "2026-12-20",
     "location": "Ichhapore, Surat, India",
     "country": "India",
@@ -10,6 +22,18 @@
     "fatalities": 9,
     "injuries": 11,
     "reference": "https://www.ndtv.com/india-news/9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321"
+  },
+  {
+    "id": 134,
+    "date": "2026-12-20",
+    "location": "Fangyuan, Changhua County, Taiwan",
+    "country": "Taiwan",
+    "lat": 23.9275,
+    "lng": 120.3235,
+    "event": "เกิดเหตุเพลิงไหม้ขนาดใหญ่ที่โรงงานรีไซเคิลพลาสติกในเขตอุตสาหกรรมฟางหยวน เทศมณฑลจางฮว่า โดยเปลวเพลิงลุกลามเผาไหม้กองเศษพลาสติกกลางแจ้งจนเกิดกลุ่มควันดำหนาทึบพวยพุ่งสู่ท้องฟ้ามองเห็นได้ไกลนับสิบกิโลเมตร เจ้าหน้าที่ดับเพลิงระดมกำลังและนำหุ่นยนต์ดับเพลิงเข้าสกัดกั้นจนควบคุมเพลิงได้สำเร็จ โดยไม่มีผู้ได้รับบาดเจ็บหรือเสียชีวิต และยังอยู่ระหว่างการตรวจสอบสาเหตุแน่ชัด",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://firstfeednews.com/2026/12/20/three-alarm-fire-plastic-recycling-plant-changhua-county-taiwan-downwind-alert/"
   },
   {
     "id": 133,
@@ -448,24 +472,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
