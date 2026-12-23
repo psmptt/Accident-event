@@ -1,6 +1,30 @@
 [
   {
-    "id": 136,
+    "id": 140,
+    "date": "2026-12-23",
+    "location": "Taishan District, New Taipei City, Taiwan",
+    "country": "Taiwan",
+    "lat": 25.0565,
+    "lng": 121.439,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงเมื่อเวลาประมาณ 04:36 น. ที่โกดังและร้านค้าเฟอร์นิเจอร์โครงสร้างเหล็กสองชั้น บนถนนซินอู่ ในเขตไท่ซาน นครนิวไทเป โดยเปลวเพลิงได้ลุกลามไปยังโรงงานบรรจุภัณฑ์และอาคารข้างเคียงรวม 4 หลัง เผาทำลายพื้นที่ราว 6,000 ตารางเมตร และอยู่ประชิดกับสถานีบริการน้ำมัน เจ้าหน้าที่ดับเพลิงกว่า 280 นายพร้อมรถดับเพลิง 109 คัน สามารถควบคุมเพลิงได้สำเร็จโดยไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต ส่วนสาเหตุของเพลิงไหม้อยู่ระหว่างการสอบสวน",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.ettoday.net/news/20261223/3293252.htm"
+  },
+  {
+    "id": 139,
+    "date": "2026-12-22",
+    "location": "Qubica AMF Facility, Lowville, New York, United States",
+    "country": "United States",
+    "lat": 43.786,
+    "lng": -75.492,
+    "event": "เกิดเหตุหม้อไอน้ำระเบิดภายในโรงงานผลิตพินโบว์ลิ่งของบริษัท Qubica AMF ในเมืองลอว์วิลล์ รัฐนิวยอร์ก แรงระเบิดทำให้คนงานวัย 61 ปีเสียชีวิต 1 ราย และมีพนักงานอีก 1 รายถูกไฟคลอกบาดเจ็บสาหัสต้องส่งตัวทางอากาศไปยังโรงพยาบาล โดยมีผู้บาดเจ็บเล็กน้อยอีก 1 ราย เจ้าหน้าที่ตำรวจท้องถิ่นและ OSHA อยู่ระหว่างการสอบสวนสาเหตุที่แน่ชัด",
+    "fatalities": 1,
+    "injuries": 2,
+    "reference": "https://www.wwnytv.com/2026/12/22/emergency-crews-amf-plant-lowville/"
+  },
+  {
+    "id": 138,
     "date": "2026-12-22",
     "location": "Ecotech-12, Greater Noida, India",
     "country": "India",
@@ -12,7 +36,19 @@
     "reference": "https://timesofindia.indiatimes.com/city/noida/massive-fire-engulfs-printing-press-in-greater-noida-firefighting-teams-battle-flames/articleshow/136941318.cms"
   },
   {
-    "id": 135,
+    "id": 137,
+    "date": "2026-12-21",
+    "location": "Al-Karkara Gold Mine, Kassala, Sudan",
+    "country": "Sudan",
+    "lat": 15.451,
+    "lng": 36.4,
+    "event": "เกิดเหตุดินและโครงสร้างถล่มที่เหมืองทองคำอัลคาร์คารา ในรัฐคัสซาลา ทางตะวันออกของซูดาน ส่งผลให้คนงานเหมืองเสียชีวิตอย่างน้อย 35 ราย และบาดเจ็บ 9 ราย ทางการและบริษัททรัพยากรแร่ธาตุซูดานระบุว่าอุบัติเหตุเกิดขึ้นหลังจากบันไดภายในปล่องเหมืองหักพังลงมาจนทำให้โครงสร้างด้านในพังถล่มตามมา",
+    "fatalities": 35,
+    "injuries": 9,
+    "reference": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse"
+  },
+  {
+    "id": 136,
     "date": "2026-12-20",
     "location": "Ichhapore, Surat, India",
     "country": "India",
@@ -24,7 +60,7 @@
     "reference": "https://www.ndtv.com/india-news/9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321"
   },
   {
-    "id": 134,
+    "id": 135,
     "date": "2026-12-20",
     "location": "Fangyuan, Changhua County, Taiwan",
     "country": "Taiwan",
@@ -36,7 +72,7 @@
     "reference": "https://firstfeednews.com/2026/12/20/three-alarm-fire-plastic-recycling-plant-changhua-county-taiwan-downwind-alert/"
   },
   {
-    "id": 133,
+    "id": 134,
     "date": "2026-12-19",
     "location": "Safran Landing Systems Plant, Molsheim, France",
     "country": "France",
@@ -48,7 +84,7 @@
     "reference": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/"
   },
   {
-    "id": 132,
+    "id": 133,
     "date": "2026-12-16",
     "location": "Ein Vered, Israel",
     "country": "Israel",
@@ -60,7 +96,7 @@
     "reference": "https://www.timesofisrael.com/liveblog_entry/two-dead-following-warehouse-fire-in-central-israel-overnight/"
   },
   {
-    "id": 131,
+    "id": 132,
     "date": "2026-12-16",
     "location": "Channelview, Texas, United States",
     "country": "United States",
@@ -72,7 +108,7 @@
     "reference": "https://apnews.com/article/houston-channelview-plant-fire-lyondellbasell-texas"
   },
   {
-    "id": 130,
+    "id": 131,
     "date": "2026-12-16",
     "location": "Barangay Paliparan 1, Dasmariñas City, Philippines",
     "country": "Philippines",
@@ -82,6 +118,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://mb.com.ph/2026/12/16/fire-hits-parcel-warehouse-in-dasmarinas"
+  },
+  {
+    "id": 130,
+    "date": "2026-12-16",
+    "location": "3 Chemicals, Ranipet, Tamil Nadu, India",
+    "country": "India",
+    "lat": 12.927,
+    "lng": 79.333,
+    "event": "เกิดเหตุหม้อไอน้ำระเบิดจนลุกลามเป็นเพลิงไหม้รุนแรงที่โรงงานสารเคมี 3 Chemicals ในนิคมอุตสาหกรรม SIPCOT เมืองรานิเพต รัฐทมิฬนาฑู แรงระเบิดและเปลวเพลิงส่งผลให้มีคนงานได้รับบาดเจ็บจากแผลไฟไหม้มากกว่า 15 ราย เจ้าหน้าที่กู้ภัยและดับเพลิงสามารถควบคุมเพลิงไว้ได้และนำตัวผู้บาดเจ็บส่งโรงพยาบาลเพื่อรับการรักษาทันที",
+    "fatalities": 0,
+    "injuries": 15,
+    "reference": "https://www.aninews.in/news/national/general-news/tamil-nadu-boiler-explosion-triggers-fire-at-chemical-manufacturing-unit-in-ranipet-over-15-workers-injured20261216140224/"
   },
   {
     "id": 129,
@@ -472,24 +520,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6936,
-    "lng": 100.5975,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
-    "fatalities": 1,
-    "injuries": 9,
-    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6963,
     "lng": 100.5964,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
     "fatalities": 0,
     "injuries": 9,
     "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6936,
+    "lng": 100.5975,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 9,
+    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
   },
   {
     "id": 95,
