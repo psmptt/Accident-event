@@ -1,6 +1,6 @@
 [
   {
-    "id": 140,
+    "id": 143,
     "date": "2026-12-23",
     "location": "Taishan District, New Taipei City, Taiwan",
     "country": "Taiwan",
@@ -12,7 +12,31 @@
     "reference": "https://www.ettoday.net/news/20261223/3293252.htm"
   },
   {
-    "id": 139,
+    "id": 142,
+    "date": "2026-12-23",
+    "location": "Forza Transportation Warehouse, Laredo, United States",
+    "country": "United States",
+    "lat": 27.6748,
+    "lng": -99.48,
+    "event": "โกดังสินค้าของบริษัท Forza Transportation Services ซึ่งอยู่ระหว่างการก่อสร้างริมทางหลวงหมายเลข 83 ทางตอนเหนือของเมืองลาเรโด รัฐเท็กซัส ได้เกิดพังถล่มลงมาอย่างกะทันหัน เหตุการณ์นี้ส่งผลให้คนงานก่อสร้างเสียชีวิตในที่เกิดเหตุ 3 ราย และได้รับบาดเจ็บอีก 3 ราย โดยสาเหตุของการพังถล่มยังอยู่ระหว่างการสืบสวนของเจ้าหน้าที่ท้องถิ่น",
+    "fatalities": 3,
+    "injuries": 3,
+    "reference": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapse"
+  },
+  {
+    "id": 141,
+    "date": "2026-12-23",
+    "location": "Dexin Chemical Co., Xinjiang County, China",
+    "country": "China",
+    "lat": 35.617,
+    "lng": 111.222,
+    "event": "เกิดเหตุระเบิดรุนแรงขึ้นที่โรงงานผลิตสารเคมีของบริษัท Dexin Chemical Co. ในอำเภอซินเจียง เมืองยวิ่นเฉิง มณฑลชานซี ส่งผลให้เกิดลูกไฟขนาดใหญ่และแรงอัดทำให้อาคารใกล้เคียงได้รับความเสียหาย เหตุการณ์ดังกล่าวทำให้มีผู้เสียชีวิตอย่างน้อย 2 ราย สูญหาย 5 ราย และมีผู้บาดเจ็บ 1 ราย โดยเจ้าหน้าที่กำลังเร่งปฏิบัติการค้นหาและสอบสวนหาสาเหตุของการระเบิด",
+    "fatalities": 2,
+    "injuries": 1,
+    "reference": "https://apnews.com/article/china-chemical-plant-explosion-shanxi-yuncheng-xinjiang-ap"
+  },
+  {
+    "id": 140,
     "date": "2026-12-22",
     "location": "Qubica AMF Facility, Lowville, New York, United States",
     "country": "United States",
@@ -24,7 +48,7 @@
     "reference": "https://www.wwnytv.com/2026/12/22/emergency-crews-amf-plant-lowville/"
   },
   {
-    "id": 138,
+    "id": 139,
     "date": "2026-12-22",
     "location": "Ecotech-12, Greater Noida, India",
     "country": "India",
@@ -36,7 +60,7 @@
     "reference": "https://timesofindia.indiatimes.com/city/noida/massive-fire-engulfs-printing-press-in-greater-noida-firefighting-teams-battle-flames/articleshow/136941318.cms"
   },
   {
-    "id": 137,
+    "id": 138,
     "date": "2026-12-21",
     "location": "Al-Karkara Gold Mine, Kassala, Sudan",
     "country": "Sudan",
@@ -48,7 +72,7 @@
     "reference": "https://www.dabangasudan.org/en/all-news/article/sudan-35-miners-killed-in-kassala-shaft-collapse"
   },
   {
-    "id": 136,
+    "id": 137,
     "date": "2026-12-20",
     "location": "Ichhapore, Surat, India",
     "country": "India",
@@ -60,7 +84,7 @@
     "reference": "https://www.ndtv.com/india-news/9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321"
   },
   {
-    "id": 135,
+    "id": 136,
     "date": "2026-12-20",
     "location": "Fangyuan, Changhua County, Taiwan",
     "country": "Taiwan",
@@ -72,7 +96,7 @@
     "reference": "https://firstfeednews.com/2026/12/20/three-alarm-fire-plastic-recycling-plant-changhua-county-taiwan-downwind-alert/"
   },
   {
-    "id": 134,
+    "id": 135,
     "date": "2026-12-19",
     "location": "Safran Landing Systems Plant, Molsheim, France",
     "country": "France",
@@ -82,6 +106,18 @@
     "fatalities": 0,
     "injuries": 4,
     "reference": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/"
+  },
+  {
+    "id": 134,
+    "date": "2026-12-18",
+    "location": "Pakistan Refinery Limited, Karachi, Pakistan",
+    "country": "Pakistan",
+    "lat": 24.8143,
+    "lng": 67.1264,
+    "event": "เกิดเหตุเพลิงไหม้ที่บริเวณเตาเผาหมายเลข 103-B ของหน่วยกลั่นน้ำมันดิบภายในโรงกลั่น Pakistan Refinery Limited ในนครการาจี ขณะที่คนงานกำลังดำเนินการปิดกั้นและแยกตัดระบบหลังตรวจพบการรั่วไหลเล็กน้อย เหตุการณ์ดังกล่าวส่งผลให้โรงกลั่นต้องสั่งปิดหน่วยแปรรูปหลักหลายหน่วยเป็นการชั่วคราวเพื่อความปลอดภัย โดยไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://propakistani.pk/2026/12/21/fire-forces-pakistan-refinery-to-shut-down-key-units/"
   },
   {
     "id": 133,
@@ -520,24 +556,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
