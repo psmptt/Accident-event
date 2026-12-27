@@ -1,6 +1,6 @@
 [
   {
-    "id": 146,
+    "id": 147,
     "date": "2026-12-26",
     "location": "Misan-dong, Siheung, South Korea",
     "country": "South Korea",
@@ -12,7 +12,7 @@
     "reference": "https://www.mk.co.kr/en/society/11204652"
   },
   {
-    "id": 145,
+    "id": 146,
     "date": "2026-12-26",
     "location": "Foundry Nagar, Agra, India",
     "country": "India",
@@ -24,7 +24,7 @@
     "reference": "https://www.aninews.in/news/national/general-news/massive-fire-breaks-out-at-footwear-chemical-manufacturing-factory-in-agra-firefighting-operations-underway20261226084226/"
   },
   {
-    "id": 144,
+    "id": 145,
     "date": "2026-12-25",
     "location": "Tongling, China",
     "country": "China",
@@ -34,6 +34,18 @@
     "fatalities": 4,
     "injuries": 0,
     "reference": "https://www.chinadaily.com.cn/a/202612/26/WS694e4024a310d5782d184081.html"
+  },
+  {
+    "id": 144,
+    "date": "2026-12-24",
+    "location": "Thangsko, East Jaintia Hills, India",
+    "country": "India",
+    "lat": 25.3217,
+    "lng": 92.4042,
+    "event": "เกิดเหตุระเบิดรุนแรงภายในเหมืองถ่านหินผิดกฎหมายประเภทหลุมหนู (rat-hole mine) ใกล้หมู่บ้านทังโก ในเขตอีสต์ไจนเตียฮิลส์ รัฐเมฆาลัย แรงระเบิดใต้ดินส่งผลให้คนงานเหมืองเสียชีวิตอย่างน้อย 8 ราย ซึ่งส่วนใหญ่เป็นแรงงานย้ายถิ่นจากรัฐอัสสัม โดยทีมกู้ภัยต้องใช้เครื่องตรวจจับก๊าซพิษเพื่อประเมินความปลอดภัยก่อนลงพื้นที่ค้นหาผู้ติดค้างใต้เหมือง",
+    "fatalities": 8,
+    "injuries": 0,
+    "reference": "https://indianexpress.com/article/india/meghalaya-mine-explosion-east-jaintia-hills-assam-workers-dead-9745347/"
   },
   {
     "id": 143,
@@ -592,24 +604,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6963,
-    "lng": 100.5964,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
-    "fatalities": 0,
-    "injuries": 9,
-    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6936,
     "lng": 100.5975,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
     "fatalities": 1,
     "injuries": 9,
     "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6963,
+    "lng": 100.5964,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
+    "fatalities": 0,
+    "injuries": 9,
+    "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
   },
   {
     "id": 95,
