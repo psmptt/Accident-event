@@ -1,6 +1,18 @@
 [
   {
-    "id": 147,
+    "id": 150,
+    "date": "2026-12-28",
+    "location": "Hay Madi, Beirut, Lebanon",
+    "country": "Lebanon",
+    "lat": 33.854,
+    "lng": 35.51,
+    "event": "เกิดเหตุเพลิงไหม้และระเบิดรุนแรงขึ้นหลายระลอกที่โรงงานรองเท้าในย่านฮัยย์ มาดี ชานเมืองตอนใต้ของกรุงเบรุต เหตุระเบิดมีสาเหตุมาจากปฏิกิริยาทางเคมีของสารทินเนอร์และวัตถุไวไฟที่จัดเก็บอยู่ภายในตัวโรงงานหลังจากเกิดเพลิงไหม้ ทั้งนี้ไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิตจากเหตุการณ์ดังกล่าว",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.straitstimes.com/world/middle-east/israel-military-denies-strikes-that-caused-large-fire-near-beirut"
+  },
+  {
+    "id": 149,
     "date": "2026-12-26",
     "location": "Misan-dong, Siheung, South Korea",
     "country": "South Korea",
@@ -12,7 +24,7 @@
     "reference": "https://www.mk.co.kr/en/society/11204652"
   },
   {
-    "id": 146,
+    "id": 148,
     "date": "2026-12-26",
     "location": "Foundry Nagar, Agra, India",
     "country": "India",
@@ -24,7 +36,7 @@
     "reference": "https://www.aninews.in/news/national/general-news/massive-fire-breaks-out-at-footwear-chemical-manufacturing-factory-in-agra-firefighting-operations-underway20261226084226/"
   },
   {
-    "id": 145,
+    "id": 147,
     "date": "2026-12-25",
     "location": "Tongling, China",
     "country": "China",
@@ -36,7 +48,7 @@
     "reference": "https://www.chinadaily.com.cn/a/202612/26/WS694e4024a310d5782d184081.html"
   },
   {
-    "id": 144,
+    "id": 146,
     "date": "2026-12-24",
     "location": "Thangsko, East Jaintia Hills, India",
     "country": "India",
@@ -48,7 +60,19 @@
     "reference": "https://indianexpress.com/article/india/meghalaya-mine-explosion-east-jaintia-hills-assam-workers-dead-9745347/"
   },
   {
-    "id": 143,
+    "id": 145,
+    "date": "2026-12-24",
+    "location": "Aspropyrgos, Greece",
+    "country": "Greece",
+    "lat": 38.0614,
+    "lng": 23.5908,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงที่คลังสินค้าห้องเย็นของบริษัทโลจิสติกส์ OB Streem บนถนนอาเกีย โซเฟีย ในเขตอุตสาหกรรมแอสโปรปีร์กอส ไฟได้ลุกลามเผาไหม้สินค้าภายในอาคารอย่างรวดเร็วและก่อให้เกิดกลุ่มควันหนาทึบ จนทางการต้องส่งข้อความแจ้งเตือนภัยฉุกเฉิน 112 ให้ประชาชนปิดประตูหน้าต่างและอยู่ในที่พัก โดยไม่มีรายงานผู้บาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.thenationalherald.com/major-fire-breaks-out-at-aspropyrgos-logistics-warehouse-112-alert-issued-blaze-brought-under-control-after-six-hours-video/"
+  },
+  {
+    "id": 144,
     "date": "2026-12-23",
     "location": "Taishan District, New Taipei City, Taiwan",
     "country": "Taiwan",
@@ -58,6 +82,18 @@
     "fatalities": 0,
     "injuries": 0,
     "reference": "https://www.ettoday.net/news/20261223/3293252.htm"
+  },
+  {
+    "id": 143,
+    "date": "2026-12-23",
+    "location": "Sorata, Bolivia",
+    "country": "Bolivia",
+    "lat": -15.7733,
+    "lng": -68.6492,
+    "event": "ฝนตกหนักจากสภาพอากาศรุนแรงส่งผลให้แม่น้ำเอ่อล้นทะลัก พัดพาโคลนและเศษซากเข้าไปท่วมปิดทางเข้าเหมืองทองคำซานโลเรนโซในพื้นที่โซราตา ทำให้คนงานเหมืองติดอยู่ใต้ดินนานเกือบสองวัน มีคนงานเสียชีวิต 1 ราย และเจ้าหน้าที่สามารถช่วยเหลือผู้รอดชีวิตออกมาได้ 26 คน โดยมีผู้บาดเจ็บอย่างน้อย 1 รายเนื่องจากภาวะขาดออกซิเจน",
+    "fatalities": 1,
+    "injuries": 1,
+    "reference": "https://www.mining.com/one-miner-dies-26-rescued-from-flooded-bolivia-gold-mine-local-media-says/"
   },
   {
     "id": 142,
@@ -604,24 +640,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6936,
-    "lng": 100.5975,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
-    "fatalities": 1,
-    "injuries": 9,
-    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6963,
     "lng": 100.5964,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
     "fatalities": 0,
     "injuries": 9,
     "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6936,
+    "lng": 100.5975,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 9,
+    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
   },
   {
     "id": 95,
