@@ -1,6 +1,30 @@
 [
   {
-    "id": 154,
+    "id": 157,
+    "date": "2026-12-31",
+    "location": "Kwan Tei North Village, Fanling, Hong Kong",
+    "country": "Hong Kong",
+    "lat": 22.5142,
+    "lng": 114.157,
+    "event": "เกิดเหตุเพลิงไหม้รุนแรงขึ้นที่โกดังเก็บสินค้าโครงสร้างแผ่นเหล็กบริเวณหมู่บ้านกวนตี้เหนือ ย่านฟานหลิง ส่งผลให้เปลวเพลิงลุกลามไปยังบ้านไม้และอาคารข้างเคียง พร้อมกับมีเสียงระเบิดดังขึ้นหลายครั้งระหว่างเกิดเหตุ เจ้าหน้าที่ดับเพลิงได้ระดมกำลังเข้าฉีดน้ำระงับเหตุและสั่งอพยพประชาชนในพื้นที่ใกล้เคียงประมาณ 20 คน โดยไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.dimsumdaily.hk/20-evacuated-after-fanling-warehouse-fire-near-kwan-tei-north-village/"
+  },
+  {
+    "id": 156,
+    "date": "2026-12-30",
+    "location": "Kurten, Texas, United States",
+    "country": "United States",
+    "lat": 30.7844,
+    "lng": -96.2736,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้วัตถุอันตรายที่โรงงานจัดเก็บน้ำมันดิบของ GulfMex Energy Services ส่งผลให้ถังบรรจุน้ำมันดิบ 10 ถึง 12 ถัง อาคารสำนักงาน และที่พักเคลื่อนที่ถูกเพลิงลุกไหม้อย่างหนัก เจ้าหน้าที่ต้องสั่งอพยพประชาชนในรัศมีครึ่งไมล์เพื่อความปลอดภัย โดยไม่มีรายงานผู้ได้รับบาดเจ็บหรือเสียชีวิต",
+    "fatalities": 0,
+    "injuries": 0,
+    "reference": "https://www.fox26houston.com/news/brazos-county-fire-some-residents-being-allowed-return-home-following-hazardous-materials-fire"
+  },
+  {
+    "id": 155,
     "date": "2026-12-29",
     "location": "Yedang Industrial Complex, Yesan County, South Korea",
     "country": "South Korea",
@@ -10,6 +34,18 @@
     "fatalities": 1,
     "injuries": 2,
     "reference": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500074"
+  },
+  {
+    "id": 154,
+    "date": "2026-12-29",
+    "location": "Araihazar, Narayanganj, Bangladesh",
+    "country": "Bangladesh",
+    "lat": 23.7915,
+    "lng": 90.6534,
+    "event": "เกิดเหตุระเบิดขึ้นที่แผนกย้อมผ้าของโรงงานทอผ้า Bhuiyan Textile ในพื้นที่ดูปตารา เขตอุปศิลาอะไรฮาซาร์ ส่งผลให้คนงานวัยรุ่น 1 รายเสียชีวิตจากบาดแผลไฟไหม้รุนแรง และมีผู้ได้รับบาดเจ็บสาหัสอีก 2 ราย โดยผลการตรวจสอบเบื้องต้นสันนิษฐานว่าการระเบิดเกิดขึ้นขณะคนงานเปิดเตาฟืนด้านหน้าหม้อต้มไอน้ำ",
+    "fatalities": 1,
+    "injuries": 2,
+    "reference": "https://www.thedailystar.net/news/bangladesh/accidents-fires/news/teenage-worker-killed-two-injured-narayanganj-textile-factory-explosion-4069811"
   },
   {
     "id": 153,
@@ -688,24 +724,24 @@
     "date": "2026-11-26",
     "location": "Phra Khanong, Bangkok, Thailand",
     "country": "Thailand",
-    "lat": 13.6936,
-    "lng": 100.5975,
-    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
-    "fatalities": 1,
-    "injuries": 9,
-    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
-  },
-  {
-    "id": 96,
-    "date": "2026-11-26",
-    "location": "Phra Khanong, Bangkok, Thailand",
-    "country": "Thailand",
     "lat": 13.6963,
     "lng": 100.5964,
     "event": "เกิดเหตุระเบิดและเพลิงไหม้ขึ้นที่หน่วยแตกตัวโมเลกุลด้วยไฮโดรเจน (Hydrocracking Unit) ภายในโรงกลั่นน้ำมันบางจาก ย่านพระโขนง กรุงเทพมหานคร เปลวเพลิงทำให้เกิดกลุ่มควันดำขนาดใหญ่และมีผู้ได้รับบาดเจ็บอย่างน้อย 9 ราย โดยมีผู้บาดเจ็บสาหัส 3-4 ราย เจ้าหน้าที่ได้ระงับสายการผลิตทั้งหมดและสั่งอพยพประชาชนใกล้เคียงชั่วคราวเพื่อความปลอดภัย",
     "fatalities": 0,
     "injuries": 9,
     "reference": "https://www.aljazeera.com/news/2026/11/26/nine-injured-in-explosion-at-oil-facility-in-thailands-bangkok"
+  },
+  {
+    "id": 96,
+    "date": "2026-11-26",
+    "location": "Phra Khanong, Bangkok, Thailand",
+    "country": "Thailand",
+    "lat": 13.6936,
+    "lng": 100.5975,
+    "event": "เกิดเหตุระเบิดและเพลิงไหม้อย่างรุนแรงที่โรงกลั่นน้ำมันบางจาก บริเวณสุขุมวิท 62 เขตพระโขนง ส่งผลให้เกิดกลุ่มควันดำขนาดใหญ่และต้องสั่งอพยพประชาชนในบริเวณใกล้เคียงชั่วคราว การตรวจสอบเบื้องต้นพบว่าเกิดจากอุปกรณ์แลกเปลี่ยนความร้อนในหน่วยไฮโดรแครกเกอร์แตกร้าว เหตุการณ์นี้ทำให้มีผู้ได้รับบาดเจ็บ 9 ราย และต่อมามีคนงานผู้รับเหมาเสียชีวิตที่โรงพยาบาล 1 ราย",
+    "fatalities": 1,
+    "injuries": 9,
+    "reference": "https://thethaiger.com/news/bangkok/bangchak-says-refinery-fire-started-in-its-hydrocracking-unit-nine-hurt"
   },
   {
     "id": 95,
